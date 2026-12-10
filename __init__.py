@@ -7,9 +7,12 @@ Two parts, as in the plan (claude/tooth-teacher-plan.md):
   drawing of the mouth lights up where to brush now (buddy.py, mouth.py).
   Day Plan's routines can start it as a step ("brush teeth"): it says on the
   bus when it starts and ends.
-* **The teacher** – level 1 (about 3–7 years): your teeth, the bacteria and
-  the sugar, and how you brush – a calm talk with "true or false?"
-  (teacher-core's Talk) – and "How much sugar?" (sugar.py), with the numbers
+* **The teacher** – three levels from the learner's grade (engines/): about
+  3–7 years (your teeth, the bacteria and the sugar, how you brush), about
+  8–12 (inside a tooth, fluoride, sugar and acid, gums and floss) and 13 and
+  up (gum disease, energy and sports drinks, going to the dentist) – a calm
+  talk with "true or false?" (teacher-core's Talk) – and "How much sugar?"
+  (sugar.py), with the numbers
   from the country's food table, a data package with its own licence.
 
 The rules:
@@ -49,7 +52,7 @@ from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
 from . import advice, buddy, mouth, sugar
-from .engines import STATEMENTS, TOPICS, all_engines
+from .engines import COUNTRY_QUESTIONS, LEVEL, STATEMENTS, TOPICS, all_engines, level_for
 
 #: the jam band's styles for brushing: lively, steady, not too loud
 BRUSH_MUSIC = {
@@ -89,6 +92,12 @@ class ToothTalk(Talk):
 
     def say_text(self, key, data=None):
         super().say_text(advice.key_for(key, self.country, self.r.has), data)
+
+    def question(self, p):
+        """A few questions are the country's own ("free until 22" in Denmark)."""
+        if p.question in COUNTRY_QUESTIONS:
+            return self.r.pair(advice.key_for("q_" + p.question, self.country, self.r.has), p.data)
+        return super().question(p)
 
 
 class ToothTeacherSkill(TeacherSkill):
@@ -179,10 +188,12 @@ class ToothTeacherSkill(TeacherSkill):
         return (learner or {}).get("teachers", {}).get(self.teacher_id, {})
 
     def choose(self, learner: dict):
-        """No topic asked for: the first not talked about yet, else the first."""
+        """No topic asked for: the first topic of the learner's level not talked
+        about yet, else the first of the level."""
         done = self._covered(learner)
-        left = [t for t in TOPICS if t not in done]
-        return (left or TOPICS)[0], None, "lesson"
+        mine = [t for t in TOPICS if LEVEL[t] == level_for((learner or {}).get("grade"))]
+        left = [t for t in mine if t not in done]
+        return (left or mine)[0], None, "lesson"
 
     def start_talk(self, eid: Optional[str] = None):
         learner = self._learner()

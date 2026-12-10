@@ -1,0 +1,4 @@
+# Level 2, "inside a tooth" (about 8–12 years): every statement in one level
+- id: level_2
+  grade: g3
+  params: {statements: [enamel_hardest, nerve_inside, enamel_grows_back]}

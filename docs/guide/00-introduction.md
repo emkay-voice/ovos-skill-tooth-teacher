@@ -18,10 +18,13 @@ under about ten to twelve can't brush really clean on their own (in the UK:
 about seven), so the buddy is meant for brushing *together*: the child
 brushes, and you brush after.
 
-**It teaches why.** Level 1 (about 3–7) has three calm talks: your teeth
-(milk teeth and adult teeth), bacteria and sugar, and how you brush. Each has
-three *true or false?* statements, where the teacher explains kindly whatever
-was chosen. And there is a game, **How much sugar?**, where you guess the
+**It teaches why.** Three levels of calm talks, chosen from the learner's
+grade: about 3–7 (your teeth, bacteria and sugar, how you brush), about 8–12
+(inside a tooth, fluoride, sugar and acid, gums and floss) and 13 and up (gum
+disease, energy and sports drinks, going to the dentist – what a check-up is
+for, wisdom teeth, and whether it costs anything where you live). Each topic
+has three *true or false?* statements, where the teacher explains kindly
+whatever was chosen. And there is a game, **How much sugar?**, where you guess the
 sugar cubes in a can of fizzy drink, a glass of juice or a small bag of
 sweets, and watch them drop onto the screen.
 

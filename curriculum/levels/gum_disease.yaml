@@ -1,0 +1,4 @@
+# Level 3, "gum disease" (13 years and up): every statement in one level
+- id: level_3
+  grade: g7
+  params: {statements: [bleeding_first_sign, periodontitis_teeth, always_hurts]}

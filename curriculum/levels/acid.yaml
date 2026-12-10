@@ -1,0 +1,4 @@
+# Level 2, "sugar and acid" (about 8–12 years): every statement in one level
+- id: level_2
+  grade: g3
+  params: {statements: [juice_good_teeth, how_often, light_no_acid]}

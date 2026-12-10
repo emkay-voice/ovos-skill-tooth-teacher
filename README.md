@@ -18,8 +18,11 @@ Brushing together, and why. Two parts, from the plan in the Emkay project:
    in each, the outside, the inside and the chewing tops. It can be a step in
    [Day Plan](https://github.com/emkay-voice/ovos-skill-day-plan)'s morning and
    bedtime routines.
-2. **The teacher** – level 1 (about 3–7): your teeth, the bacteria and the
-   sugar, and how you brush, as calm talks with *true or false?*; and
+2. **The teacher** – three levels, from the learner's grade, as calm talks
+   with *true or false?*: about 3–7 (your teeth, the bacteria and the sugar,
+   how you brush), about 8–12 (inside a tooth, fluoride, sugar and acid, gums
+   and floss) and 13 and up (gum disease, energy and sports drinks, going to
+   the dentist); and
    **"How much sugar?"** – guess how many sugar cubes are in a glass of juice
    or a can of cola, and watch them drop onto the screen.
 

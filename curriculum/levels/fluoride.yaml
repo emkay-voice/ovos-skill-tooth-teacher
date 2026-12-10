@@ -1,0 +1,4 @@
+# Level 2, "fluoride" (about 8–12 years): every statement in one level
+- id: level_2
+  grade: g3
+  params: {statements: [fluoride_protects, more_paste_better, no_fluoride_same]}

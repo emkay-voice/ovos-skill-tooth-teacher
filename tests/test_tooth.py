@@ -65,7 +65,7 @@ def test_same_fields_in_every_language():
 
 # ---- advice: a source and a date for every piece, from the country ---------------------
 
-ADVICE = re.compile(r"^(talk_(teeth|sugar|brushing)_\d+|step_why_\w+|brush_spit|qa_(how_long|toothpaste|adult_teeth|"
+ADVICE = re.compile(r"^(talk_[a-z_]+_\d+|step_why_\w+|brush_spit|qa_(how_long|toothpaste|adult_teeth|"
                     r"fluoride|why_holes|toothache))(_dk|_gb)?\.dialog$")
 
 
@@ -335,3 +335,42 @@ def test_it_offers_day_plan_its_help(skill):
     skill.bus.on("ovos.day_plan.helper.register", lambda m: got.append(m.data))
     skill.bus.emit(Message("ovos.day_plan.helpers.ping"))
     assert got and got[-1]["picture"] == "toothbrush" and got[-1]["ended"] == "ovos.tooth_teacher.brush.ended"
+
+
+# ---- levels 2 and 3 ------------------------------------------------------------------------
+
+def test_the_grade_decides_the_level(skill):
+    from ovos_skill_tooth_teacher.engines import LEVEL, level_for
+    assert level_for(None) == 1 and level_for("p3") == 1 and level_for("g2") == 1
+    assert level_for("g3") == 2 and level_for("g6") == 2
+    assert level_for("g7") == 3 and level_for("g10") == 3
+    assert skill.choose({"grade": "g1"})[0] == "teeth"
+    assert skill.choose({"grade": "g4"})[0] == "inside_tooth"
+    assert skill.choose({"grade": "g8"})[0] == "gum_disease"
+    done = {"teachers": {"tooth": {"inside_tooth": {"covered_at": 1}}}, "grade": "g4"}
+    assert skill.choose(done)[0] == "fluoride"
+    assert sorted(set(LEVEL.values())) == [1, 2, 3]
+
+
+def test_a_country_question_is_the_countrys_own(skill, monkeypatch):
+    monkeypatch.setattr(ToothTeacherSkill, "lang", property(lambda self: "en-US"))
+    engine = skill.engines["dentist"]
+    p = engine.problem("free_dental")
+    asked = {}
+    for country in ("dk", "gb", None):
+        talk = tooth.ToothTalk(skill._teacher(), {"name": "Sonia"}, "dentist", country, skill.sources,
+                               skill.covered, questions=[p])
+        asked[country] = talk.question(p)[0]
+    assert "Denmark" in asked["dk"] and "22" in asked["dk"]
+    assert "England" in asked["gb"] and "18" in asked["gb"]
+    assert "some countries" in asked[None]
+
+
+def test_level_2_and_3_advice_is_sourced_per_country():
+    src = advice.Sources()
+    for statement in ("more_paste_better", "floss_between", "free_dental"):
+        for c in advice.COUNTRIES:
+            assert src.cite(f"step_why_{statement}_{c}"), (statement, c)
+    for key in ("talk_fluoride_2", "talk_gums_2", "talk_dentist_2"):
+        for c in advice.COUNTRIES:
+            assert src.cite(f"{key}_{c}"), (key, c)

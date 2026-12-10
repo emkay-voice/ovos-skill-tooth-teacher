@@ -1,5 +1,5 @@
 # The tooth teacher's levels on the shared grade ladder: level 1 (about 3–7)
-# from p3. Levels 2 (about 8–12) and 3 (13 and up) come later. Our own
+# from p3, level 2 (about 8–12) from g3, level 3 (13 and up) from g7. Our own
 # reading of what tooth teaching for children covers, built on the Danish
 # health sources and NHS (sources.json) – not a country's curriculum. The
 # goals are talked about, not tested: only which topics were talked about is kept.
@@ -10,3 +10,19 @@ p3:
     practise: [sugar/level_1]
   - goal: brushing
     practise: [brushing/level_1]
+g3:
+  - goal: inside_tooth
+    practise: [inside_tooth/level_2]
+  - goal: fluoride
+    practise: [fluoride/level_2]
+  - goal: acid
+    practise: [acid/level_2]
+  - goal: gums
+    practise: [gums/level_2]
+g7:
+  - goal: gum_disease
+    practise: [gum_disease/level_3]
+  - goal: drinks
+    practise: [drinks/level_3]
+  - goal: dentist
+    practise: [dentist/level_3]

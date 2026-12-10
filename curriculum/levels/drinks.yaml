@@ -1,0 +1,4 @@
+# Level 3, "energy and sports drinks" (13 years and up): every statement in one level
+- id: level_3
+  grade: g7
+  params: {statements: [energy_just_soda, sports_drinks_acid, brush_right_after]}

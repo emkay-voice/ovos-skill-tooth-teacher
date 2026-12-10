@@ -28,7 +28,7 @@ from os.path import dirname, join
 from ovos_utils.fakebus import FakeBus
 
 from ovos_skill_tooth_teacher import ToothTeacherSkill, advice, buddy, mouth, sugar
-from ovos_skill_tooth_teacher.engines import COUNTRY_STEPS, STATEMENTS, TOPICS
+from ovos_skill_tooth_teacher.engines import COUNTRY_QUESTIONS, COUNTRY_STEPS, LEVEL, STATEMENTS, TOPICS
 
 ROOT = dirname(dirname(os.path.abspath(__file__)))
 GUIDE = join(ROOT, "docs", "guide")
@@ -153,20 +153,35 @@ def versions(key):
     return rows
 
 
+def _statement(text):
+    """'True or false: Enamel is …' -> 'Enamel is …'."""
+    q = text.split(":", 1)[-1].strip()
+    return q[:1].upper() + q[1:]
+
+
 def topics_page():
-    out = ["# The topics (level 1, about 3–7)", "",
+    ages = {1: "about 3–7 years", 2: "about 8–12 years", 3: "13 and up"}
+    out = ["# The topics", "",
+           "Three levels. A learner's grade (set in the control panel) decides the level the teacher starts at; "
+           "any topic can still be asked for by name.", "",
            "Each topic is a calm talk: a few sentences, each with its source written under it on the screen, "
            "then three *true or false?* statements. Whatever is chosen, the teacher says kindly what is so – "
            "nobody is wrong. Lines that give advice come in the version for the country the assistant stands in.", ""]
+    level = None
     for eid in TOPICS:
-        out += [f"## {line('topic_' + eid).capitalize()}", "", "| Where | What is said | Source |", "|---|---|---|"]
+        if LEVEL[eid] != level:
+            level = LEVEL[eid]
+            out += [f"## Level {level} ({ages[level]})", ""]
+        out += [f"### {line('topic_' + eid).capitalize()}", "", "| Where | What is said | Source |", "|---|---|---|"]
         for key in numbered("talk_" + eid):
             for where, text, src in versions(key):
                 out.append(f"| {where} | {text} | {src} |")
         out += ["", "**True or false?**", "", "| Statement | Answer | The teacher's explanation |", "|---|---|---|"]
         for st, true in STATEMENTS[eid].items():
-            q = line("q_" + st).split(":", 1)[-1].strip()
-            q = q[:1].upper() + q[1:]
+            if st in COUNTRY_QUESTIONS:
+                q = "<br>".join(f"*{w}:* " + _statement(t) for w, t, _ in versions("q_" + st))
+            else:
+                q = _statement(line("q_" + st))
             if st in COUNTRY_STEPS:
                 why = "<br>".join(f"*{w}:* {t}" for w, t, _ in versions("step_why_" + st))
             else:

@@ -1,8 +1,12 @@
-# The topics (level 1, about 3–7)
+# The topics
+
+Three levels. A learner's grade (set in the control panel) decides the level the teacher starts at; any topic can still be asked for by name.
 
 Each topic is a calm talk: a few sentences, each with its source written under it on the screen, then three *true or false?* statements. Whatever is chosen, the teacher says kindly what is so – nobody is wrong. Lines that give advice come in the version for the country the assistant stands in.
 
-## Your teeth
+## Level 1 (about 3–7 years)
+
+### Your teeth
 
 | Where | What is said | Source |
 |---|---|---|
@@ -20,7 +24,7 @@ Each topic is a calm talk: a few sentences, each with its source written under i
 
 > So remember: milk teeth and adult teeth both need brushing every day.
 
-## Bacteria and sugar
+### Bacteria and sugar
 
 | Where | What is said | Source |
 |---|---|---|
@@ -38,7 +42,7 @@ Each topic is a calm talk: a few sentences, each with its source written under i
 
 > So remember: sweet things all at once – and brush your teeth morning and evening.
 
-## Brushing your teeth
+### Brushing your teeth
 
 | Where | What is said | Source |
 |---|---|---|
@@ -64,3 +68,139 @@ Each topic is a calm talk: a few sentences, each with its source written under i
 | Small children can brush their teeth really clean on their own. | false | *Denmark:* That's false. It's hard! A grown-up helps and brushes after you until you are ten to twelve.<br>*the United Kingdom:* That's false. It's hard! A grown-up helps until you are about seven, and keeps an eye on it after that.<br>*anywhere else:* That's false. It's hard! A grown-up helps and brushes after you, until your dentist says you can do it yourself. |
 
 > Want to try? Say "let's brush our teeth", and we'll brush together for two minutes, with music.
+
+## Level 2 (about 8–12 years)
+
+### Inside a tooth
+
+| Where | What is said | Source |
+|---|---|---|
+| everywhere | A tooth is built in layers. On the outside is the enamel – the hardest thing in your whole body. | [sundhed.dk – Tænder (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/om-oere-naese-og-hals/taender/), checked 2026-12-10 |
+| everywhere | Under the enamel is the dentine, and right in the middle is the pulp – soft tissue with nerves and blood vessels. That's why it can hurt when a hole gets deep. | [sundhed.dk – Tænder (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/om-oere-naese-og-hals/taender/), checked 2026-12-10; [Lex – Tandben (Den Store Danske)](https://lex.dk/tandben), checked 2026-12-10 |
+| everywhere | Skin, hair and nails keep renewing themselves. Enamel doesn't. That's why it's worth looking after. | [sundhed.dk – Tænder (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/om-oere-naese-og-hals/taender/), checked 2026-12-10; [Lex – Tandemalje (Den Store Danske)](https://lex.dk/tandemalje), checked 2026-12-10 |
+
+**True or false?**
+
+| Statement | Answer | The teacher's explanation |
+|---|---|---|
+| Enamel is the hardest thing in your body. | true | That's true. Enamel is harder than any of your bones. |
+| There are nerves inside every tooth. | true | That's true. In the middle of the tooth, under the enamel and the dentine, there are nerves and blood vessels. |
+| If the enamel wears away, it grows back. | false | That's false. Once the enamel is gone, your body can't make new enamel. That's why we brush and go easy on acid. |
+
+> So remember: the enamel protects the whole tooth, and you only get it once.
+
+### Fluoride
+
+| Where | What is said | Source |
+|---|---|---|
+| everywhere | Fluoride is something in toothpaste. It helps protect your teeth from holes. | [Tandlægeskolerne – Klinisk vejledning: fluorid (Tandlægeskolerne i Aarhus og København, oktober 2025)](https://tandlaegeskolen.au.dk/fileadmin/user_upload/Kliniske_vejledninger/Vejledninger_2025/IOOS_fluorid_vejl_FINAL_okt2025.pdf), checked 2026-12-10; [NHS – Children's teeth](https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/), checked 2026-12-10 |
+| Denmark | Children under six only need as much toothpaste as fits on their little fingernail. A little more as you get older. | [Tandlægeskolerne – Klinisk vejledning: fluorid (Tandlægeskolerne i Aarhus og København, oktober 2025)](https://tandlaegeskolen.au.dk/fileadmin/user_upload/Kliniske_vejledninger/Vejledninger_2025/IOOS_fluorid_vejl_FINAL_okt2025.pdf), checked 2026-12-10 |
+| the United Kingdom | From three to six, a pea-sized blob is enough. The toothpaste should have at least 1,000 ppm fluoride. | [NHS – Children's teeth](https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/), checked 2026-12-10 |
+| anywhere else | How much toothpaste you need depends on your age. Your dentist can tell you what's right for you. | [Tandlægeskolerne – Klinisk vejledning: fluorid (Tandlægeskolerne i Aarhus og København, oktober 2025)](https://tandlaegeskolen.au.dk/fileadmin/user_upload/Kliniske_vejledninger/Vejledninger_2025/IOOS_fluorid_vejl_FINAL_okt2025.pdf), checked 2026-12-10; [NHS – Children's teeth](https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/), checked 2026-12-10 |
+| everywhere | And remember: spit out, but don't rinse. Then the fluoride stays on your teeth. | [sundhed.dk – Caries hos børn (Lægehåndbogen)](https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/paediatri/tilstande-og-sygdomme/oevrige-sygdomme/caries-hos-boern/), checked 2026-12-10; [NHS – How to keep your teeth clean](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/), checked 2026-12-10 |
+
+**True or false?**
+
+| Statement | Answer | The teacher's explanation |
+|---|---|---|
+| Fluoride in toothpaste helps protect your teeth from holes. | true | That's true. That's why brushing with fluoride toothpaste is recommended. |
+| The more toothpaste, the better. | false | *Denmark:* That's false. A small amount is enough: for children under six, as much as fits on their little fingernail. A little more as you get older.<br>*the United Kingdom:* That's false. A small amount is enough: a smear for under-threes, and a pea-sized blob from three to six.<br>*anywhere else:* That's false. A small amount is enough. Your dentist can tell you how much is right for you. |
+| Toothpaste without fluoride protects just as well. | false | That's false. It's the fluoride that protects against holes. So check that your toothpaste has it. |
+
+> So remember: fluoride toothpaste, a small amount, and spit out without rinsing.
+
+### Sugar and acid
+
+| Where | What is said | Source |
+|---|---|---|
+| everywhere | You know that bacteria make acid from sugar. But many drinks are acidic all by themselves – like fizzy drinks, juice and squash. | [sundhed.dk – Huller i tænderne (caries) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/sygdomme/tandpleje/caries/), checked 2026-12-10; [Herlev Kommunale Tandpleje – Syreskader](https://herlev.dk/Media/638180986971637638/syreskader_.pdf), checked 2026-12-10 |
+| everywhere | Acid can dissolve the enamel a little at a time. That's called acid erosion. And sugar-free drinks are acidic too. | [Herlev Kommunale Tandpleje – Syreskader](https://herlev.dk/Media/638180986971637638/syreskader_.pdf), checked 2026-12-10 |
+| everywhere | It's not only how much sugar you have – how often matters a lot. Every time, your teeth have to deal with a new acid attack. | [sundhed.dk – Huller i tænderne (caries) (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/sygdomme/tandpleje/caries/), checked 2026-12-10 |
+
+**True or false?**
+
+| Statement | Answer | The teacher's explanation |
+|---|---|---|
+| Juice is good for your teeth, because it's made from fruit. | false | That's false. Juice has both a lot of sugar and acid. Water is the best thing to drink when you're thirsty. |
+| How often you have something sweet matters a lot for your teeth. | true | That's true. Every time sugar gets into your mouth, the bacteria make acid. So it's better to have sweet things all at once than a little all day. |
+| Sugar-free fizzy drinks can't harm your teeth. | false | That's false. There's no sugar for the bacteria, but the drink is still acidic, and the acid can damage the enamel. |
+
+> So remember: water when you're thirsty, sweet things all at once, and acidic drinks only now and then.
+
+### Gums and floss
+
+| Where | What is said | Source |
+|---|---|---|
+| everywhere | Around every tooth is the gum. If the bacteria – the plaque – stay there for days, the gum gets red and swollen and bleeds when you brush. | [Herlev Kommunale Tandpleje – Tandkødsbetændelse](https://herlev.dk/Media/638180988954145759/tandkoedsbetaendelse.pdf), checked 2026-12-10; [NHS – Gum disease](https://www.nhs.uk/conditions/gum-disease/), checked 2026-12-10 |
+| Denmark | Your toothbrush can't reach between your teeth. So you use floss where the teeth are close together – for children about two or three times a week. | [Herlev Kommunale Tandpleje – Tandkødsbetændelse](https://herlev.dk/Media/638180988954145759/tandkoedsbetaendelse.pdf), checked 2026-12-10 |
+| the United Kingdom | Your toothbrush can't reach between your teeth. The NHS advises cleaning between them every day with floss or small interdental brushes – a grown-up can show you how. | [NHS – Gum disease](https://www.nhs.uk/conditions/gum-disease/), checked 2026-12-10 |
+| anywhere else | Your toothbrush can't reach between your teeth. That's what floss and small interdental brushes are for. Ask your dentist how often you should use them. | [Herlev Kommunale Tandpleje – Tandkødsbetændelse](https://herlev.dk/Media/638180988954145759/tandkoedsbetaendelse.pdf), checked 2026-12-10; [NHS – Gum disease](https://www.nhs.uk/conditions/gum-disease/), checked 2026-12-10 |
+| everywhere | The good news is that gums can get healthy again. Keep brushing – along the gum too – and the bleeding stops after a while. | [Herlev Kommunale Tandpleje – Tandkødsbetændelse](https://herlev.dk/Media/638180988954145759/tandkoedsbetaendelse.pdf), checked 2026-12-10 |
+
+**True or false?**
+
+| Statement | Answer | The teacher's explanation |
+|---|---|---|
+| If your gums bleed, you should stop brushing there. | false | That's false. The bleeding means the gum needs more cleaning, not less. Brush gently there. If it doesn't stop, tell a grown-up and see the dentist. |
+| Your toothbrush can't clean between your teeth. | true | *Denmark:* That's true. So you use floss where the teeth are close together – for children about two or three times a week.<br>*the United Kingdom:* That's true. That's why the NHS advises cleaning between your teeth every day with floss or small interdental brushes.<br>*anywhere else:* That's true. Floss and small interdental brushes reach where the toothbrush can't. Ask your dentist how often you should use them. |
+| Gums that bleed can get healthy again. | true | That's true. When you brush well along the gum every day, it usually gets healthy again. If the bleeding doesn't stop, the dentist should have a look. |
+
+> So remember: brush along the gum too, clean between your teeth, and gums that bleed need more care – not less.
+
+## Level 3 (13 and up)
+
+### Gum disease
+
+| Where | What is said | Source |
+|---|---|---|
+| everywhere | Gingivitis – inflammation of the gums – is very common. It comes from plaque along the gum line, and the first sign is often gums that bleed when you brush. | [sundhed.dk – Tandkødsbetændelse og parodontitis (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/taender/tandkoedsbetaendelse-og-parodontitis/), checked 2026-12-10; [NHS – Gum disease](https://www.nhs.uk/conditions/gum-disease/), checked 2026-12-10 |
+| everywhere | If it isn't treated, it can turn into periodontitis, where what holds the tooth in place breaks down. In the end you can lose teeth. | [sundhed.dk – Tandkødsbetændelse og parodontitis (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/taender/tandkoedsbetaendelse-og-parodontitis/), checked 2026-12-10; [Lex – Parodontitis (Den Store Danske)](https://lex.dk/parodontitis), checked 2026-12-10; [NHS – Gum disease](https://www.nhs.uk/conditions/gum-disease/), checked 2026-12-10 |
+| everywhere | Gingivitis goes away with good brushing every day and cleaning between your teeth. A dentist or dental hygienist can clean off what you can't reach yourself. | [sundhed.dk – Tandkødsbetændelse og parodontitis (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/taender/tandkoedsbetaendelse-og-parodontitis/), checked 2026-12-10; [NHS – Gum disease](https://www.nhs.uk/conditions/gum-disease/), checked 2026-12-10 |
+
+**True or false?**
+
+| Statement | Answer | The teacher's explanation |
+|---|---|---|
+| Gums that bleed when you brush can be an early sign of gum disease. | true | That's true. Bleeding when you brush is one of the first signs. It's worth taking seriously and getting checked by a dentist. |
+| Gum disease that isn't treated can make you lose teeth. | true | That's true. Periodontitis breaks down what holds your teeth in place, so they can get loose. That's why it should be treated early. |
+| Gum disease always hurts, so you'd notice it. | false | That's false. At first it gives few signs, and it often doesn't hurt. That's one reason regular check-ups matter. |
+
+> So remember: bleeding gums are a sign – not something to ignore. Clean well, and let a dentist have a look.
+
+### Energy and sports drinks
+
+| Where | What is said | Source |
+|---|---|---|
+| everywhere | Energy drinks aren't just fizzy drinks. They have a lot of caffeine, and often more sugar than fizzy drinks. | [Fødevarestyrelsen – Energidrikke – folder](https://foedevarestyrelsen.dk/Media/638207086555731806/Energidrik_Folder_F%C3%B8devarestyrelsen_2015.pdf), checked 2026-12-10 |
+| everywhere | They're also acidic – like fizzy drinks, juice and sports drinks. Sugar-free ones too. The acid wears down the enamel. | [Herlev Kommunale Tandpleje – Syreskader](https://herlev.dk/Media/638180986971637638/syreskader_.pdf), checked 2026-12-10; [Oral Health Foundation – Dental erosion](https://www.dentalhealth.org/dental-erosion), checked 2026-12-10 |
+| everywhere | After something acidic, the enamel is soft for a while. So wait about an hour before you brush your teeth. | [Herlev Kommunale Tandpleje – Syreskader](https://herlev.dk/Media/638180986971637638/syreskader_.pdf), checked 2026-12-10; [Oral Health Foundation – Dental erosion](https://www.dentalhealth.org/dental-erosion), checked 2026-12-10 |
+
+**True or false?**
+
+| Statement | Answer | The teacher's explanation |
+|---|---|---|
+| An energy drink is basically the same as a fizzy drink. | false | That's false. Energy drinks have a lot of caffeine, and often more sugar. Too much caffeine can make children and young people restless and sleep badly. |
+| Sports drinks are acidic too. | true | That's true. Like fizzy drinks and energy drinks, they can wear down the enamel – especially if you sip them over a long time. |
+| After a fizzy drink, it's best to brush your teeth straight away. | false | That's false. The acid has softened the enamel, and brushing straight away can wear it down. Wait about an hour. |
+
+> So remember: water is the best drink, acidic drinks only now and then and not sipped all day, and wait an hour before brushing.
+
+### Going to the dentist
+
+| Where | What is said | Source |
+|---|---|---|
+| everywhere | Gum disease often doesn't hurt at first. At a check-up the dentist can find it early, while it's small. | [sundhed.dk – Tandkødsbetændelse og parodontitis (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/taender/tandkoedsbetaendelse-og-parodontitis/), checked 2026-12-10; [nidirect – Gum disease](https://www.nidirect.gov.uk/conditions/gum-disease), checked 2026-12-10 |
+| Denmark | In Denmark dental care is free for children and young people until they turn 22. You're called in automatically. | [borger.dk – Tandlæger](https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/tandlaeger), checked 2026-12-10; [Københavns Kommune – Tandpleje for børn og unge](https://www.kk.dk/borger/sundhed-og-forebyggelse/tandpleje/tandpleje-for-boern-og-unge), checked 2026-12-10 |
+| the United Kingdom | In England, NHS dental treatment is free if you're under 18, or under 19 and in full-time education. | [NHS – Who can get free NHS dental treatment](https://www.nhs.uk/nhs-services/dentists/who-can-get-free-nhs-dental-treatment/), checked 2026-12-10 |
+| anywhere else | In some countries children and young people can see the dentist for free, but it differs. Ask a grown-up how it works where you live. | [borger.dk – Tandlæger](https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/tandlaeger), checked 2026-12-10; [NHS – Who can get free NHS dental treatment](https://www.nhs.uk/nhs-services/dentists/who-can-get-free-nhs-dental-treatment/), checked 2026-12-10 |
+| everywhere | The last teeth, the wisdom teeth, usually come in your late teens or early twenties – and many people never get all four. | [sundhed.dk – Ikke frembrudt visdomstand (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/sygdomme/tandpleje/ikke-frembrudt-visdomstand/), checked 2026-12-10; [NHS – Wisdom tooth removal](https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/), checked 2026-12-10; [Guy's and St Thomas' NHS – Wisdom teeth](https://guysandstthomas.nhs.uk/health-information/wisdom-teeth), checked 2026-12-10 |
+
+**True or false?**
+
+| Statement | Answer | The teacher's explanation |
+|---|---|---|
+| You only need to see the dentist when something hurts. | false | That's false. Gum disease, for example, can be there without hurting. Check-ups find it early. |
+| Everyone gets four wisdom teeth. | false | That's false. Many people are born without one or more of them, and some never come all the way through. The dentist keeps an eye on them. |
+| *Denmark:* In Denmark the dentist is free until you turn 22.<br>*the United Kingdom:* In England, NHS dental treatment is free for everyone under 18.<br>*anywhere else:* In some countries children and young people can see the dentist for free. | true | *Denmark:* That's true. Child and youth dental care is free until you turn 22, and you're called in automatically.<br>*the United Kingdom:* That's true. It's free if you're under 18, or under 19 and in full-time education.<br>*anywhere else:* That's true. It differs from country to country – ask a grown-up how it works where you live. |
+
+> So remember: go to check-ups even when nothing hurts – the dentist would rather find things early.

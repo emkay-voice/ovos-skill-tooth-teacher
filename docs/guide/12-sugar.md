@@ -17,7 +17,7 @@ The tables are separate data packages with their own licences, never part of the
 | two scoops of ice cream | 100 g | 19 g = 5 | – | – | – | – |
 | a tablespoon of ketchup | 15 g | 3 g = 1 | – | – | – | – |
 | a small bag of sweets | 50 g | 26 g = 7 | 43 g = 11 | 39 g = 10 | 31 g = 8 | 29 g = 7 |
-| a bar of milk chocolate | 50 g | 30 g = 7 | 31 g = 8 | 14 g = 4 | 14 g = 4 | 23 g = 6 |
+| a bar of milk chocolate | 50 g | 30 g = 7 | 28 g = 7 | 28 g = 7 | 26 g = 7 | 28 g = 7 |
 | a small box of raisins | 30 g | 21 g = 5 | – | – | – | – |
 | a bowl of cornflakes | 30 g | 2 g = 1 | – | – | – | – |
 | a piece of cake | 60 g | 22 g = 5 | 18 g = 5 | 22 g = 5 | 17 g = 4 | 18 g = 4 |

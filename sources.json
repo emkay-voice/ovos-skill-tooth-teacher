@@ -66,6 +66,102 @@
    "title": "Børn og huller i tænderne (Patienthåndbogen)",
    "url": "https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/illustrationer/praesentationer/boern-og-huller-i-taenderne/",
    "checked": "2026-12-10"
+  },
+  "lex_enamel": {
+   "name": "Lex",
+   "title": "Tandemalje (Den Store Danske)",
+   "url": "https://lex.dk/tandemalje",
+   "checked": "2026-12-10"
+  },
+  "lex_dentin": {
+   "name": "Lex",
+   "title": "Tandben (Den Store Danske)",
+   "url": "https://lex.dk/tandben",
+   "checked": "2026-12-10"
+  },
+  "lex_parodontitis": {
+   "name": "Lex",
+   "title": "Parodontitis (Den Store Danske)",
+   "url": "https://lex.dk/parodontitis",
+   "checked": "2026-12-10"
+  },
+  "herlev_acid": {
+   "name": "Herlev Kommunale Tandpleje",
+   "title": "Syreskader",
+   "url": "https://herlev.dk/Media/638180986971637638/syreskader_.pdf",
+   "checked": "2026-12-10"
+  },
+  "herlev_gums": {
+   "name": "Herlev Kommunale Tandpleje",
+   "title": "Tandkødsbetændelse",
+   "url": "https://herlev.dk/Media/638180988954145759/tandkoedsbetaendelse.pdf",
+   "checked": "2026-12-10"
+  },
+  "sundhed_gum_disease": {
+   "name": "sundhed.dk",
+   "title": "Tandkødsbetændelse og parodontitis (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/taender/tandkoedsbetaendelse-og-parodontitis/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_wisdom": {
+   "name": "sundhed.dk",
+   "title": "Ikke frembrudt visdomstand (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/sygdomme/tandpleje/ikke-frembrudt-visdomstand/",
+   "checked": "2026-12-10"
+  },
+  "fvst_energy": {
+   "name": "Fødevarestyrelsen",
+   "title": "Energidrikke – folder",
+   "url": "https://foedevarestyrelsen.dk/Media/638207086555731806/Energidrik_Folder_F%C3%B8devarestyrelsen_2015.pdf",
+   "checked": "2026-12-10"
+  },
+  "borger_dental": {
+   "name": "borger.dk",
+   "title": "Tandlæger",
+   "url": "https://www.borger.dk/sundhed-og-sygdom/sundhedskort--laegevalg-og-tandlaege/tandlaeger",
+   "checked": "2026-12-10"
+  },
+  "kk_dental": {
+   "name": "Københavns Kommune",
+   "title": "Tandpleje for børn og unge",
+   "url": "https://www.kk.dk/borger/sundhed-og-forebyggelse/tandpleje/tandpleje-for-boern-og-unge",
+   "checked": "2026-12-10"
+  },
+  "nhs_gum_disease": {
+   "name": "NHS",
+   "title": "Gum disease",
+   "url": "https://www.nhs.uk/conditions/gum-disease/",
+   "checked": "2026-12-10"
+  },
+  "nhs_free_dental": {
+   "name": "NHS",
+   "title": "Who can get free NHS dental treatment",
+   "url": "https://www.nhs.uk/nhs-services/dentists/who-can-get-free-nhs-dental-treatment/",
+   "checked": "2026-12-10"
+  },
+  "nhs_wisdom": {
+   "name": "NHS",
+   "title": "Wisdom tooth removal",
+   "url": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/",
+   "checked": "2026-12-10"
+  },
+  "nidirect_gum": {
+   "name": "nidirect",
+   "title": "Gum disease",
+   "url": "https://www.nidirect.gov.uk/conditions/gum-disease",
+   "checked": "2026-12-10"
+  },
+  "ohf_erosion": {
+   "name": "Oral Health Foundation",
+   "title": "Dental erosion",
+   "url": "https://www.dentalhealth.org/dental-erosion",
+   "checked": "2026-12-10"
+  },
+  "gstt_wisdom": {
+   "name": "Guy's and St Thomas' NHS",
+   "title": "Wisdom teeth",
+   "url": "https://guysandstthomas.nhs.uk/health-information/wisdom-teeth",
+   "checked": "2026-12-10"
   }
  },
  "texts": {
@@ -229,6 +325,204 @@
   ],
   "qa_toothache": [
    "sundhed_toothache"
+  ],
+  "talk_inside_tooth_1": [
+   "sundhed_teeth"
+  ],
+  "talk_inside_tooth_2": [
+   "sundhed_teeth",
+   "lex_dentin"
+  ],
+  "talk_inside_tooth_3": [
+   "sundhed_teeth",
+   "lex_enamel"
+  ],
+  "step_why_enamel_hardest": [
+   "sundhed_teeth",
+   "lex_enamel"
+  ],
+  "step_why_nerve_inside": [
+   "sundhed_teeth"
+  ],
+  "step_why_enamel_grows_back": [
+   "lex_enamel",
+   "sundhed_teeth"
+  ],
+  "talk_fluoride_1": [
+   "ioos_fluoride",
+   "nhs_children"
+  ],
+  "talk_fluoride_2": [
+   "ioos_fluoride",
+   "nhs_children"
+  ],
+  "talk_fluoride_2_dk": [
+   "ioos_fluoride"
+  ],
+  "talk_fluoride_2_gb": [
+   "nhs_children"
+  ],
+  "talk_fluoride_3": [
+   "sundhed_caries_children",
+   "nhs_clean"
+  ],
+  "step_why_fluoride_protects": [
+   "ioos_fluoride",
+   "nhs_children"
+  ],
+  "step_why_more_paste_better": [
+   "ioos_fluoride",
+   "nhs_children"
+  ],
+  "step_why_more_paste_better_dk": [
+   "ioos_fluoride"
+  ],
+  "step_why_more_paste_better_gb": [
+   "nhs_children"
+  ],
+  "step_why_no_fluoride_same": [
+   "ioos_fluoride",
+   "nhs_children"
+  ],
+  "talk_acid_1": [
+   "sundhed_caries",
+   "herlev_acid"
+  ],
+  "talk_acid_2": [
+   "herlev_acid"
+  ],
+  "talk_acid_3": [
+   "sundhed_caries"
+  ],
+  "step_why_juice_good_teeth": [
+   "herlev_acid",
+   "sundhed_first_teeth"
+  ],
+  "step_why_how_often": [
+   "sundhed_caries"
+  ],
+  "step_why_light_no_acid": [
+   "herlev_acid"
+  ],
+  "talk_gums_1": [
+   "herlev_gums",
+   "nhs_gum_disease"
+  ],
+  "talk_gums_2": [
+   "herlev_gums",
+   "nhs_gum_disease"
+  ],
+  "talk_gums_2_dk": [
+   "herlev_gums"
+  ],
+  "talk_gums_2_gb": [
+   "nhs_gum_disease"
+  ],
+  "talk_gums_3": [
+   "herlev_gums"
+  ],
+  "step_why_bleeding_stop": [
+   "herlev_gums",
+   "nhs_gum_disease"
+  ],
+  "step_why_floss_between": [
+   "herlev_gums",
+   "nhs_gum_disease"
+  ],
+  "step_why_floss_between_dk": [
+   "herlev_gums"
+  ],
+  "step_why_floss_between_gb": [
+   "nhs_gum_disease"
+  ],
+  "step_why_gums_heal": [
+   "herlev_gums",
+   "nhs_gum_disease"
+  ],
+  "talk_gum_disease_1": [
+   "sundhed_gum_disease",
+   "nhs_gum_disease"
+  ],
+  "talk_gum_disease_2": [
+   "sundhed_gum_disease",
+   "lex_parodontitis",
+   "nhs_gum_disease"
+  ],
+  "talk_gum_disease_3": [
+   "sundhed_gum_disease",
+   "nhs_gum_disease"
+  ],
+  "step_why_bleeding_first_sign": [
+   "sundhed_gum_disease",
+   "nhs_gum_disease"
+  ],
+  "step_why_periodontitis_teeth": [
+   "lex_parodontitis",
+   "nhs_gum_disease"
+  ],
+  "step_why_always_hurts": [
+   "sundhed_gum_disease",
+   "nidirect_gum"
+  ],
+  "talk_drinks_1": [
+   "fvst_energy"
+  ],
+  "talk_drinks_2": [
+   "herlev_acid",
+   "ohf_erosion"
+  ],
+  "talk_drinks_3": [
+   "herlev_acid",
+   "ohf_erosion"
+  ],
+  "step_why_energy_just_soda": [
+   "fvst_energy"
+  ],
+  "step_why_sports_drinks_acid": [
+   "ohf_erosion"
+  ],
+  "step_why_brush_right_after": [
+   "herlev_acid",
+   "ohf_erosion"
+  ],
+  "talk_dentist_1": [
+   "sundhed_gum_disease",
+   "nidirect_gum"
+  ],
+  "talk_dentist_2": [
+   "borger_dental",
+   "nhs_free_dental"
+  ],
+  "talk_dentist_2_dk": [
+   "borger_dental",
+   "kk_dental"
+  ],
+  "talk_dentist_2_gb": [
+   "nhs_free_dental"
+  ],
+  "talk_dentist_3": [
+   "sundhed_wisdom",
+   "nhs_wisdom",
+   "gstt_wisdom"
+  ],
+  "step_why_only_when_pain": [
+   "sundhed_gum_disease",
+   "nidirect_gum"
+  ],
+  "step_why_wisdom_everyone": [
+   "sundhed_wisdom",
+   "gstt_wisdom"
+  ],
+  "step_why_free_dental": [
+   "borger_dental",
+   "nhs_free_dental"
+  ],
+  "step_why_free_dental_dk": [
+   "borger_dental",
+   "kk_dental"
+  ],
+  "step_why_free_dental_gb": [
+   "nhs_free_dental"
   ]
  }
 }
