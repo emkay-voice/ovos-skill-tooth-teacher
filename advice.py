@@ -7,10 +7,10 @@ advice has a version per country we have read the advice of
 (``talk_brushing_2``) for any other country, which says only what all the
 sources agree on and points to the local dentist for the rest.
 
-The country comes from the location in mycroft.conf, never from the
-language: a Danish-speaking assistant in Sweden is not given Danish advice
-as if it were Swedish. OpenVoiceOS' default location (Lawrence, Kansas)
-counts as unknown, as in the rights teacher.
+The country comes from the location in mycroft.conf (teacher-core's
+``place()``), never from the language: a Danish-speaking assistant in Sweden
+is not given Danish advice as if it were Swedish. OpenVoiceOS' default
+location (Lawrence, Kansas) counts as unknown.
 
 Every advice line names its source and the day it was checked
 (sources.json); the board writes the source under the line while it is said.
@@ -19,32 +19,10 @@ import json
 from os.path import dirname, join
 from typing import Dict, List, Optional
 
-from ovos_teacher_core.safety import country_of
-
 FILE = join(dirname(__file__), "sources.json")
 
 #: the countries whose advice we have read and written lines for
 COUNTRIES = ("dk", "gb", "se", "no")
-
-
-def is_ovos_default(location: Optional[dict]) -> bool:
-    try:
-        city = location["city"]
-        return city["name"] == "Lawrence" and city["state"]["code"] == "KS"
-    except (KeyError, TypeError):
-        return False
-
-
-def country(location: Optional[dict]) -> Optional[str]:
-    """"dk" from the location – None when there is none, or it is
-    OpenVoiceOS' default that nobody chose."""
-    if is_ovos_default(location):
-        return None
-    try:
-        code = country_of(location)
-    except Exception:  # noqa: BLE001 – no location
-        return None
-    return code.lower() if code else None
 
 
 def key_for(key: str, country_code: Optional[str], has) -> str:

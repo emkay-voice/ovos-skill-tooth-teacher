@@ -138,6 +138,15 @@ def _cap(text: str) -> str:
     return text[:1].upper() + text[1:]
 
 
+def drawing(r, a: Amount, shown: Optional[int] = None) -> dict:
+    """The sugar cubes of ``a`` on the board, ``shown`` of them (all when None),
+    with the grams and where the number is from – in the game and beside an answer."""
+    return {"kind": "sugar", "food": r.line("food_" + a.food), "cubes": a.cubes,
+            "shown": a.cubes if shown is None else shown, "grams": a.sugar,
+            "grams_text": r.pair("sugar_grams", {"grams": SugarGame._grams(a.sugar)})[1],
+            "source_label": r.pair("source_line", {"sources": a.credit_name})[1]}
+
+
 class SugarGame(Session):
     """Three "how many sugar cubes?" and one "which has more?". Nothing is
     kept – it is a game. The cubes drop onto the screen one at a time while
@@ -155,9 +164,7 @@ class SugarGame(Session):
         return self.r.line("food_" + food)
 
     def _drawing(self, a: Amount, shown: int, guess=None, other: Optional[Amount] = None, other_shown: int = 0):
-        d = {"kind": "sugar", "food": self._name(a.food), "cubes": a.cubes, "shown": shown, "grams": a.sugar,
-             "grams_text": self.r.pair("sugar_grams", {"grams": self._grams(a.sugar)})[1],
-             "source_label": self.r.pair("source_line", {"sources": a.credit_name})[1]}
+        d = drawing(self.r, a, shown)
         if guess is not None:
             d["guess_text"] = self.r.pair("sugar_your_guess", {"guess": guess})[1]
         if other is not None:

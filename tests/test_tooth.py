@@ -92,12 +92,6 @@ def test_a_country_gets_its_own_advice_and_others_the_plain():
             assert has(f"step_why_{statement}_{c}"), (statement, c)
 
 
-def test_the_country_is_from_the_location_never_the_default():
-    lawrence = {"city": {"name": "Lawrence", "state": {"code": "KS", "country": {"code": "US"}}}}
-    assert advice.country(lawrence) is None
-    assert advice.country(None) is None
-    dk = {"city": {"name": "Helsingør", "state": {"code": "84", "country": {"code": "DK"}}}}
-    assert advice.country(dk) == "dk"
 
 
 def test_danish_advice_is_the_danish_sources():
@@ -227,8 +221,34 @@ def test_day_plan_can_start_it(skill):
 def test_questions_in_common_query(skill, monkeypatch):
     monkeypatch.setattr(ToothTeacherSkill, "lang", property(lambda self: "en-US"))
     got = skill.answer_question("how long should you brush your teeth")
-    assert got and got["then"] == "brush" and got["offer"] == "qa_offer_buddy"
+    assert got and got.then == "brush" and got.offer == "qa_offer_buddy"
+    assert len(got.lines) == 2 and "minutes" in got.lines[0][0]          # the advice, and its source under it
     assert skill.answer_question("what is the capital of france") is None
+
+
+def test_the_country_is_from_the_location_never_the_default(skill, monkeypatch):
+    """teacher-core's place(): OpenVoiceOS' default location is nobody's place."""
+    for loc, country in (({"city": {"name": "Lawrence", "state": {"code": "KS", "country": {"code": "US"}}},
+                           "coordinate": {"latitude": 38.97, "longitude": -95.24}, "timezone": {"code": "America/Chicago"}},
+                          None),
+                         ({}, None),
+                         ({"city": {"name": "Helsingør", "state": {"code": "84", "country": {"code": "DK"}}}}, "dk")):
+        monkeypatch.setattr(ToothTeacherSkill, "location", property(lambda self, loc=loc: loc))
+        assert skill.country() == country, loc
+
+
+def test_yes_starts_the_buddy_or_the_game(skill, monkeypatch):
+    """The offer's yes calls then_brush / then_sugar – the same from common query and an intent."""
+    monkeypatch.setattr(ToothTeacherSkill, "lang", property(lambda self: "en-US"))
+    monkeypatch.setattr(skill, "country", lambda: "gb")
+    started = []
+    skill.start_brushing = lambda source="asked": started.append(("brush", source))
+    skill.start_sugar = lambda first=None: started.append(("sugar", first))
+    skill.show_board = lambda b: None
+    skill.ask_yesno = lambda *a, **k: "yes"
+    skill.say_answer(skill.answer_question("how long should you brush your teeth"))
+    skill.say_answer(skill.answer_question("how much sugar is in a can of cola"))
+    assert started == [("brush", "asked"), ("sugar", "fizzy_drink")]
 
 
 # ---- not reviewed: marked, and blocking a real release -----------------------------------
@@ -321,7 +341,8 @@ def test_sugar_question_in_common_query(skill, monkeypatch):
     monkeypatch.setattr(ToothTeacherSkill, "lang", property(lambda self: "en-US"))
     monkeypatch.setattr(skill, "country", lambda: "gb")
     got = skill.answer_question("how much sugar is in a can of cola")
-    assert got and got["then"] == "sugar" and "sugar cubes" in got["answer"] and got["answer"][0].isupper()
+    assert got and got.then == "sugar" and "sugar cubes" in got.said and got.said[0].isupper()
+    assert got.drawing["kind"] == "sugar" and got.drawing["shown"] == got.drawing["cubes"] > 0
 
 
 def test_the_cubes_are_drawn():

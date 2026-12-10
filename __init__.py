@@ -44,6 +44,7 @@ from typing import Optional
 
 from ovos_bus_client.message import Message
 from ovos_teacher_core import board as core_board
+from ovos_teacher_core.answer import Answer
 from ovos_teacher_core.lesson import Talk
 from ovos_teacher_core.progress import TopicsProgress
 from ovos_teacher_core.engine import CHOICE
@@ -154,10 +155,9 @@ class ToothTeacherSkill(TeacherSkill):
 
     # ---- where the assistant is ---------------------------------------------
     def country(self) -> Optional[str]:
-        try:
-            return advice.country(self.location)
-        except Exception:  # noqa: BLE001 – no location: the plain advice
-            return None
+        """"dk" – None when nobody chose a place (then the plain advice)."""
+        place = self.place()
+        return place.country.lower() if place and place.country else None
 
     def _r(self):
         return self._teacher().renderer
@@ -272,33 +272,44 @@ class ToothTeacherSkill(TeacherSkill):
                 best = max(best, len(phrase))
         return best
 
-    def _sourced(self, key: str, data=None) -> str:
-        """A line, and where it comes from said after it: "… Det siger sundhed.dk."."""
+    def _sourced(self, key: str, data=None) -> list:
+        """A line, and where it comes from as a line of its own under it:
+        "… " / "Det siger sundhed.dk."."""
         r = self._r()
-        line = r.line(key, data)
+        lines = [r.pair(key, data)]
         names = []
         for x in self.sources.cite(key):
             if x["name"] not in names:
                 names.append(x["name"])
         if names:
-            line += " " + r.line("qa_source", {"sources": r.join(names)})
-        return line
+            lines.append(r.pair("qa_source", {"sources": r.join(names)}))
+        return lines
+
+    def sugar_answer(self, food: str) -> Optional[Answer]:
+        """"En dåse sodavand har 35 gram sukker – det er 9 sukkerknalder.",
+        with the cubes beside it and the food table under it."""
+        a = sugar.amount(food, self.country(), self.lang)
+        if not a:
+            return None
+        r = self._r()
+        said, written = r.pair("sugar_answer", {"food": r.line("food_" + food), "grams": int(a.sugar + 0.5),
+                                                "cubes": r.line("sugar_cubes_one" if a.cubes == 1 else "sugar_cubes",
+                                                                {"cubes": a.cubes})})
+        answer = Answer(r.line("food_" + food), conf=0.9, drawing=sugar.drawing(r, a))
+        answer.add((sugar._cap(said), sugar._cap(written)))
+        answer.add(r.pair("qa_source", {"sources": a.credit_name}))
+        answer.offer, answer.then, answer.offer_data = "qa_offer_sugar", "sugar", {"food": food}
+        return answer
 
     def answer_question(self, utterance: str):
         """"Hvor længe skal man børste tænder?", "hvad er fluor?": a short answer
         with its source, and an offer to brush or to talk more. "Hvor meget
         sukker er der i en cola?": the grams and the cubes, from the food table."""
-        about_sugar = self._said(utterance, "ask_sugar")
-        if about_sugar:
+        if self._said(utterance, "ask_sugar"):
             food = self._food_in(utterance)
-            a = sugar.amount(food, self.country(), self.lang) if food else None
-            if a:
-                r = self._r()
-                line = r.line("sugar_answer", {"food": r.line("food_" + food), "grams": int(a.sugar + 0.5),
-                                               "cubes": r.line("sugar_cubes_one" if a.cubes == 1 else "sugar_cubes",
-                                                               {"cubes": a.cubes})})
-                line = sugar._cap(line) + " " + r.line("qa_source", {"sources": a.credit_name})
-                return {"answer": line, "conf": 0.9, "offer": "qa_offer_sugar", "then": "sugar", "food": food}
+            answer = self.sugar_answer(food) if food else None
+            if answer:
+                return answer
         best, found = 0, None
         for voc, entry in QUESTIONS.items():
             n = self._said(utterance, voc)
@@ -308,10 +319,14 @@ class ToothTeacherSkill(TeacherSkill):
             return None
         key, offer, then = found
         r = self._r()
-        data = {"answer": self._sourced(self._key(key)), "conf": 0.9, "offer": offer, "then": then}
+        a = Answer(r.line("topic_" + then) if then in self.engines else r.line("subject"), conf=0.9)
+        for line in self._sourced(self._key(key)):
+            a.add(line)
         if then in self.engines:
-            data["offer_data"] = {"topic": r.line("topic_" + then)}
-        return data
+            a.offer, a.then, a.offer_data = offer, "talk", {"topic": r.line("topic_" + then), "eid": then}
+        else:
+            a.offer, a.then = offer, then
+        return a
 
     def _food_in(self, utterance: str) -> Optional[str]:
         best, found = 0, None
@@ -321,19 +336,24 @@ class ToothTeacherSkill(TeacherSkill):
                 best, found = n, food
         return found
 
-    def after_answer(self, data: dict):
-        then = data.get("then")
-        if then == "sugar":
-            self.start_sugar(data.get("food"))
-        elif then == "brush":
-            self.start_brushing("asked")
-        elif then in self.engines:
-            self.start_talk(then)
+    def then_sugar(self, data: dict):
+        self.start_sugar((data.get("offer_data") or {}).get("food"))
+
+    def then_brush(self, data: dict):
+        self.start_brushing("asked")
+
+    def then_talk(self, data: dict):
+        eid = (data.get("offer_data") or {}).get("eid")
+        if eid in self.engines:
+            self.start_talk(eid)
 
     def handle_toothache(self, message):
         """Toothache, a broken or knocked-out tooth: never a diagnosis – a
         grown-up, and the dentist."""
-        self.say(self._sourced(self._key("qa_toothache")))
+        a = Answer(self._r().line("subject"), conf=1.0)
+        for line in self._sourced(self._key("qa_toothache")):
+            a.add(line)
+        self.say_answer(a)
 
     # ---- how much sugar? ------------------------------------------------------------
     def handle_sugar_game(self, message):

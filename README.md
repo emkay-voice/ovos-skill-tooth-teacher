@@ -91,6 +91,10 @@ yoghurt with fruit – and you guess how many sugar cubes it has. Then the
 cubes drop onto the screen one by one, and the teacher says how many it
 really was (4 grams of sugar to a cube). "Which has more sugar?" compares two.
 
+Asked straight out – "how much sugar is in a can of cola?" – the answer comes
+with the cubes beside it on the screen and the food table under it, and then
+"shall we play how much sugar?".
+
 The numbers are **total sugars per 100 g** from the country's food
 composition database, multiplied by a portion we have chosen (a glass is 200
 ml, a can 330 ml). They come from a separate data package with its own
