@@ -1,0 +1,267 @@
+"""The tooth teacher: its statements and texts, the brushing buddy's two
+minutes on a fake clock – and the rules it must never break."""
+import json
+import os
+import re
+from os.path import dirname, join
+
+import pytest
+from ovos_bus_client.message import Message
+from ovos_teacher_core.testing import check_curriculum, check_dialogs, check_engine, check_locale
+from ovos_utils.fakebus import FakeBus
+
+import ovos_skill_tooth_teacher as tooth
+from ovos_skill_tooth_teacher import ToothTeacherSkill, advice, buddy, mouth
+from ovos_skill_tooth_teacher.engines import COUNTRY_STEPS, STATEMENTS, all_engines
+
+ROOT = dirname(dirname(__file__))
+LOCALE = join(ROOT, "locale")
+CURRICULUM = join(ROOT, "curriculum")
+#: every language; Danish first, as the one the others are checked against
+LANGS = ["da-DK"] + sorted(d for d in os.listdir(LOCALE) if d != "da-DK")
+HAND = ("da-DK", "en-US")
+
+
+# ---- the statements and texts ------------------------------------------------------
+
+@pytest.fixture(scope="module")
+def engines():
+    out = all_engines()
+    for e in out:
+        assert check_engine(e, seeds=30, curriculum=CURRICULUM) == []
+    return out
+
+
+def test_every_statement_is_in_a_level(engines):
+    for e in engines:
+        used = {s for lvl in e.levels for s in lvl.params["statements"]}
+        assert used == set(STATEMENTS[e.id]), e.id
+
+
+def test_texts(engines):
+    assert check_dialogs(engines, LOCALE, LANGS) == []
+    assert check_locale(LOCALE, LANGS) == []
+    assert check_curriculum(CURRICULUM, engines) == []
+
+
+def test_every_language_has_every_file():
+    want = set(os.listdir(join(LOCALE, "en-US")))
+    for lang in LANGS:
+        assert set(os.listdir(join(LOCALE, lang))) == want, lang
+
+
+def _fields(path):
+    with open(path, encoding="utf-8") as f:
+        return set(re.findall(r"{(\w+)}", f.read()))
+
+
+def test_same_fields_in_every_language():
+    for name in os.listdir(join(LOCALE, "en-US")):
+        if name.endswith(".dialog"):
+            want = _fields(join(LOCALE, "en-US", name))
+            for lang in LANGS:
+                assert _fields(join(LOCALE, lang, name)) == want, (lang, name)
+
+
+# ---- advice: a source and a date for every piece, from the country ---------------------
+
+ADVICE = re.compile(r"^(talk_(teeth|sugar|brushing)_\d+|step_why_\w+|brush_spit|qa_(how_long|toothpaste|adult_teeth|"
+                    r"fluoride|why_holes|toothache))(_dk|_gb)?\.dialog$")
+
+
+def test_every_piece_of_advice_has_a_source_and_a_date():
+    src = advice.Sources()
+    for name in os.listdir(join(LOCALE, "en-US")):
+        if ADVICE.match(name):
+            key = name[:-len(".dialog")]
+            cites = src.cite(key)
+            assert cites, key
+            for c in cites:
+                assert c["url"].startswith("https://") and re.match(r"\d{4}-\d{2}-\d{2}$", c["checked"]), key
+
+
+def test_a_country_gets_its_own_advice_and_others_the_plain():
+    has = lambda k: os.path.isfile(join(LOCALE, "da-DK", k + ".dialog"))  # noqa: E731
+    assert advice.key_for("talk_brushing_2", "dk", has) == "talk_brushing_2_dk"
+    assert advice.key_for("talk_brushing_2", "gb", has) == "talk_brushing_2_gb"
+    assert advice.key_for("talk_brushing_2", "se", has) == "talk_brushing_2"
+    assert advice.key_for("talk_brushing_2", None, has) == "talk_brushing_2"
+    for statement in COUNTRY_STEPS:
+        for c in advice.COUNTRIES:
+            assert has(f"step_why_{statement}_{c}"), (statement, c)
+
+
+def test_the_country_is_from_the_location_never_the_default():
+    lawrence = {"city": {"name": "Lawrence", "state": {"code": "KS", "country": {"code": "US"}}}}
+    assert advice.country(lawrence) is None
+    assert advice.country(None) is None
+    dk = {"city": {"name": "Helsingør", "state": {"code": "84", "country": {"code": "DK"}}}}
+    assert advice.country(dk) == "dk"
+
+
+def test_danish_advice_is_the_danish_sources():
+    src = advice.Sources()
+    for key, ids in src.texts.items():
+        if key.endswith("_dk"):
+            assert all(src.sources[i]["name"] != "NHS" for i in ids), key
+        if key.endswith("_gb"):
+            assert all(src.sources[i]["name"] == "NHS" for i in ids), key
+
+
+def test_no_diagnosis_for_toothache():
+    for lang in HAND:
+        for name in ("qa_toothache.dialog", "qa_toothache_dk.dialog"):
+            with open(join(LOCALE, lang, name), encoding="utf-8") as f:
+                text = f.read().lower()
+            assert ("tandlæge" in text) if lang == "da-DK" else ("dentist" in text)
+            for word in ("caries", "betændelse", "infection", "hul i", "a hole"):
+                assert word not in text
+
+
+# ---- the brushing buddy's plan --------------------------------------------------------
+
+def test_two_minutes_four_parts_three_surfaces():
+    plan = buddy.plan()
+    assert len(plan) == 12
+    assert plan[0].start == 0 and plan[-1].end == buddy.TOTAL
+    for a, b in zip(plan, plan[1:]):
+        assert a.end == pytest.approx(b.start)
+    assert [s.part for s in plan[::3]] == list(buddy.PARTS)
+    assert buddy.at(plan, 0).part == "upper_left" and buddy.at(plan, 0).surface == "outside"
+    assert buddy.at(plan, 60).part == "lower_right"
+    assert buddy.at(plan, 120) is None
+
+
+def test_clock_and_week():
+    assert buddy.clock(buddy.left(0)) == "2:00"
+    assert buddy.clock(buddy.left(55.2)) == "1:05"
+    log = [{"day": "2026-12-10", "when": "morning"}, {"day": "2026-12-10", "when": "morning"},
+           {"day": "2026-12-09", "when": "evening"}, {"day": "2026-12-01", "when": "evening"}]
+    assert buddy.this_week(log, "2026-12-10") == {"done": 2, "of": 14}
+    assert buddy.when(7) == "morning" and buddy.when(19) == "evening"
+
+
+def test_the_mouth_lights_up_where_to_brush():
+    d = {"kind": "brush", "state": "brushing", "part": "upper_left", "surface": "inside", "left": 100,
+         "clock": "1:40", "part_name": "Top left", "surface_name": "The inside"}
+    svg = mouth.svg({"drawing": d, "current": "Now the inside"})
+    assert svg.startswith("<svg") and svg.count(mouth.GLOW) >= 5 and "1:40" in svg
+    assert "<image" not in svg and "filter" not in svg          # drawings only, no photos, no filters
+    done = mouth.svg({"drawing": {"kind": "brush", "state": "done", "clock": "0:00", "done_name": "Clean teeth!"}})
+    assert "Clean teeth!" in done
+
+
+# ---- the skill on a fake bus ----------------------------------------------------------
+
+@pytest.fixture
+def skill(tmp_path):
+    bus = FakeBus()
+    s = ToothTeacherSkill(skill_id="ovos-skill-tooth-teacher.test", bus=bus)
+    s.settings["learners_file"] = str(tmp_path / "learners.json")
+    s._log_path = lambda: str(tmp_path / "brushing.json")
+    s.said = []
+    s.say = lambda text, *a, **k: s.said.append(text)
+    s.frames = []
+    s._brush_show = lambda drawing, current="": s.frames.append((dict(drawing), current))
+    return s
+
+
+class _Clock:
+    """A fake monotonic clock: waiting moves it on, nothing sleeps."""
+
+    def __init__(self):
+        self.t = 1000.0
+
+    def monotonic(self):
+        return self.t
+
+    def wait(self, seconds=None):
+        self.t += seconds or 0
+        return False
+
+    def is_set(self):
+        return False
+
+
+def test_two_minutes_brushed_on_a_fake_clock(skill, monkeypatch):
+    clock = _Clock()
+    monkeypatch.setattr(tooth.time, "monotonic", clock.monotonic)
+    monkeypatch.setattr(skill, "_music_start", lambda: None)     # no jam band
+    assert skill._brush_two_minutes(clock) is True
+    r = skill._r()
+    said = " ".join(skill.said)
+    for part in buddy.PARTS:
+        assert any(line in said for line in r.variants("brush_part_" + part)), part
+    assert any(line in said for line in r.variants("brush_halfway"))
+    clocks = [d["clock"] for d, _ in skill.frames]
+    assert clocks[0] == "2:00" and "1:00" in clocks and skill.frames[-1][0]["state"] == "done"
+    lit = {d.get("part") for d, _ in skill.frames if d.get("state") == "brushing"}
+    assert lit == set(buddy.PARTS)
+
+
+def test_brushing_is_kept_as_a_morning_or_an_evening_only(skill):
+    from datetime import datetime
+    assert skill._log_brushing(datetime(2026, 12, 10, 7, 30)) == 1
+    assert skill._log_brushing(datetime(2026, 12, 10, 7, 45)) == 1     # the same morning
+    assert skill._log_brushing(datetime(2026, 12, 10, 19, 0)) == 2
+    log = skill._read_log()
+    assert all(set(e) == {"day", "when"} for entries in log.values() for e in entries)
+
+
+def test_stop_ends_the_brushing(skill):
+    import threading
+    skill._brushing = threading.Event()
+    assert skill.can_stop() is True
+    assert skill.stop() is True
+    assert skill._brushing is None or skill._brushing.is_set()
+
+
+def test_day_plan_can_start_it(skill):
+    started = []
+    skill.start_brushing = lambda source="asked": started.append(source)
+    skill.handle_brush_bus(Message("ovos.tooth_teacher.brush.start", {"source": "day_plan"}))
+    assert started == ["day_plan"]
+
+
+def test_questions_in_common_query(skill, monkeypatch):
+    monkeypatch.setattr(ToothTeacherSkill, "lang", property(lambda self: "en-US"))
+    got = skill.answer_question("how long should you brush your teeth")
+    assert got and got["then"] == "brush" and got["offer"] == "qa_offer_buddy"
+    assert skill.answer_question("what is the capital of france") is None
+
+
+# ---- not reviewed: marked, and blocking a real release -----------------------------------
+
+def test_review_json_lists_every_text_and_none_is_reviewed_yet():
+    with open(join(ROOT, "review.json"), encoding="utf-8") as f:
+        review = json.load(f)
+    for lang in LANGS:
+        names = {n for n in os.listdir(join(LOCALE, lang)) if n.endswith((".dialog", ".intent", ".voc", ".json"))}
+        assert set(review[lang]) == names, lang
+    for lang, files in review.items():
+        if lang.startswith("_"):
+            continue
+        for name, state in files.items():
+            if state["reviewed"]:
+                assert state["by"] and state["date"], (lang, name)
+
+
+def test_marked_as_not_reviewed_for_the_grown_ups():
+    with open(join(ROOT, "README.md"), encoding="utf-8") as f:
+        assert "Not reviewed yet" in f.read()
+    with open(join(ROOT, "pyproject.toml"), encoding="utf-8") as f:
+        assert "not reviewed yet" in f.read().lower()
+    for lang in LANGS:
+        with open(join(LOCALE, lang, "controlpanel.json"), encoding="utf-8") as f:
+            assert json.load(f).get("tooth.not_reviewed"), lang
+        with open(join(LOCALE, lang, "skill.json"), encoding="utf-8") as f:
+            assert json.load(f)["description"], lang
+
+
+def test_the_child_never_hears_the_warning():
+    for lang in HAND:
+        for name in os.listdir(join(LOCALE, lang)):
+            if name.endswith(".dialog"):
+                with open(join(LOCALE, lang, name), encoding="utf-8") as f:
+                    text = f.read().lower()
+                assert "gennemset" not in text and "reviewed" not in text, (lang, name)

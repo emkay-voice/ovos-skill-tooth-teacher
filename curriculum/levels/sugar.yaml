@@ -1,0 +1,4 @@
+# Level 1, "the bacteria and the sugar" (about 3–7 years)
+- id: level_1
+  grade: p3
+  params: {statements: [bacteria_sugar, often_sweets, see_bacteria]}

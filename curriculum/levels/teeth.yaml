@@ -1,0 +1,4 @@
+# Level 1, "your teeth" (about 3–7 years): every statement in one level
+- id: level_1
+  grade: p3
+  params: {statements: [milk_teeth_matter, more_adult_teeth, teeth_change]}

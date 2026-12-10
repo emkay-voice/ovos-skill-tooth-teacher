@@ -1,0 +1,29 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Tooth Teacher",
+ "description": "Not reviewed yet. The brushing buddy: two minutes of brushing with music, a countdown and a mouth that shows where to brush – and a teacher about teeth, bacteria and sugar. The texts have not been reviewed by a dentist yet.",
+ "examples": [
+  "Let's brush our teeth.",
+  "Start the brushing buddy.",
+  "Teach me about teeth.",
+  "Tell me about bacteria and sugar.",
+  "How long should you brush your teeth?",
+  "When do you get adult teeth?",
+  "What is fluoride?",
+  "How many times have I brushed my teeth?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

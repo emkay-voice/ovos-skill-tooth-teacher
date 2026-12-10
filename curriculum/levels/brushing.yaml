@@ -1,0 +1,4 @@
+# Level 1, "how you brush" (about 3–7 years)
+- id: level_1
+  grade: p3
+  params: {statements: [rinse_after, two_minutes, brush_alone]}

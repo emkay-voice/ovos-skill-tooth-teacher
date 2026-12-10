@@ -1,0 +1,234 @@
+{
+ "_about": "Where every piece of tooth advice the teacher says comes from. 'texts' maps a dialog (the same name in every language) to its sources; 'checked' is the day the source was last read through. A dialog ending in _dk or _gb is the advice of that country, chosen from the location in mycroft.conf; one with no ending is said where the teacher doesn't know the country's advice, and only says what every source agrees on. Texts not listed are the teacher's own words (greetings, 'here comes the next question') and give no advice.",
+ "sources": {
+  "sundhed_teeth": {
+   "name": "sundhed.dk",
+   "title": "Tænder (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/om-oere-naese-og-hals/taender/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_kids_0_5": {
+   "name": "sundhed.dk",
+   "title": "Tandpleje hos børn 0-5 år (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/mave-og-tarm/sygdomme/taender/tandpleje-hos-boern/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_first_teeth": {
+   "name": "sundhed.dk",
+   "title": "Barnets første tænder (mælketænderne) (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/boern/om-boern/boerns-udvikling/barnets-foerste-taender/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_caries": {
+   "name": "sundhed.dk",
+   "title": "Huller i tænderne (caries) (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/sygdomme/tandpleje/caries/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_caries_children": {
+   "name": "sundhed.dk",
+   "title": "Caries hos børn (Lægehåndbogen)",
+   "url": "https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/paediatri/tilstande-og-sygdomme/oevrige-sygdomme/caries-hos-boern/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_toothache": {
+   "name": "sundhed.dk",
+   "title": "Tandpine (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/mund-mave-tarm/tandpine/",
+   "checked": "2026-12-10"
+  },
+  "ioos_fluoride": {
+   "name": "Tandlægeskolerne",
+   "title": "Klinisk vejledning: fluorid (Tandlægeskolerne i Aarhus og København, oktober 2025)",
+   "url": "https://tandlaegeskolen.au.dk/fileadmin/user_upload/Kliniske_vejledninger/Vejledninger_2025/IOOS_fluorid_vejl_FINAL_okt2025.pdf",
+   "checked": "2026-12-10"
+  },
+  "herlev_brushing": {
+   "name": "Herlev Kommunale Tandpleje",
+   "title": "Tandbørstning",
+   "url": "https://herlev.dk/Media/638180988695431360/tandboerstning.pdf",
+   "checked": "2026-12-10"
+  },
+  "nhs_children": {
+   "name": "NHS",
+   "title": "Children's teeth",
+   "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/",
+   "checked": "2026-12-10"
+  },
+  "nhs_clean": {
+   "name": "NHS",
+   "title": "How to keep your teeth clean",
+   "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+   "checked": "2026-12-10"
+  },
+  "sundhed_kids_holes": {
+   "name": "sundhed.dk",
+   "title": "Børn og huller i tænderne (Patienthåndbogen)",
+   "url": "https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/illustrationer/praesentationer/boern-og-huller-i-taenderne/",
+   "checked": "2026-12-10"
+  }
+ },
+ "texts": {
+  "brush_spit": [
+   "sundhed_caries_children",
+   "nhs_clean"
+  ],
+  "brush_spit_dk": [
+   "sundhed_caries_children"
+  ],
+  "brush_spit_gb": [
+   "nhs_clean"
+  ],
+  "qa_adult_teeth": [
+   "sundhed_teeth"
+  ],
+  "qa_fluoride": [
+   "ioos_fluoride",
+   "nhs_children"
+  ],
+  "qa_fluoride_dk": [
+   "ioos_fluoride"
+  ],
+  "qa_fluoride_gb": [
+   "nhs_children"
+  ],
+  "qa_how_long": [
+   "herlev_brushing",
+   "nhs_children"
+  ],
+  "qa_how_long_dk": [
+   "herlev_brushing"
+  ],
+  "qa_how_long_gb": [
+   "nhs_children"
+  ],
+  "qa_toothache_dk": [
+   "sundhed_toothache"
+  ],
+  "qa_toothpaste": [
+   "ioos_fluoride",
+   "nhs_children"
+  ],
+  "qa_toothpaste_dk": [
+   "ioos_fluoride"
+  ],
+  "qa_toothpaste_gb": [
+   "nhs_children"
+  ],
+  "qa_why_holes": [
+   "sundhed_caries"
+  ],
+  "step_why_bacteria_sugar": [
+   "sundhed_caries"
+  ],
+  "step_why_brush_alone": [
+   "sundhed_first_teeth",
+   "nhs_children"
+  ],
+  "step_why_brush_alone_dk": [
+   "sundhed_first_teeth"
+  ],
+  "step_why_brush_alone_gb": [
+   "nhs_children"
+  ],
+  "step_why_milk_teeth_matter": [
+   "sundhed_kids_0_5"
+  ],
+  "step_why_more_adult_teeth": [
+   "sundhed_teeth"
+  ],
+  "step_why_often_sweets": [
+   "sundhed_caries"
+  ],
+  "step_why_rinse_after": [
+   "sundhed_caries_children",
+   "nhs_clean"
+  ],
+  "step_why_rinse_after_dk": [
+   "sundhed_caries_children"
+  ],
+  "step_why_rinse_after_gb": [
+   "nhs_clean"
+  ],
+  "step_why_see_bacteria": [
+   "sundhed_kids_holes"
+  ],
+  "step_why_teeth_change": [
+   "sundhed_teeth"
+  ],
+  "step_why_two_minutes": [
+   "herlev_brushing",
+   "nhs_children"
+  ],
+  "step_why_two_minutes_dk": [
+   "herlev_brushing"
+  ],
+  "step_why_two_minutes_gb": [
+   "nhs_children"
+  ],
+  "talk_brushing_1": [
+   "ioos_fluoride",
+   "herlev_brushing",
+   "nhs_children"
+  ],
+  "talk_brushing_1_dk": [
+   "ioos_fluoride",
+   "herlev_brushing"
+  ],
+  "talk_brushing_1_gb": [
+   "nhs_children"
+  ],
+  "talk_brushing_2": [
+   "ioos_fluoride",
+   "nhs_children"
+  ],
+  "talk_brushing_2_dk": [
+   "ioos_fluoride"
+  ],
+  "talk_brushing_2_gb": [
+   "nhs_children"
+  ],
+  "talk_brushing_3": [
+   "sundhed_caries_children",
+   "nhs_children"
+  ],
+  "talk_brushing_3_dk": [
+   "sundhed_caries_children"
+  ],
+  "talk_brushing_3_gb": [
+   "nhs_children"
+  ],
+  "talk_brushing_4": [
+   "sundhed_first_teeth",
+   "nhs_children"
+  ],
+  "talk_brushing_4_dk": [
+   "sundhed_first_teeth"
+  ],
+  "talk_brushing_4_gb": [
+   "nhs_children"
+  ],
+  "talk_sugar_1": [
+   "sundhed_kids_holes",
+   "sundhed_caries"
+  ],
+  "talk_sugar_2": [
+   "sundhed_caries"
+  ],
+  "talk_sugar_3": [
+   "sundhed_caries"
+  ],
+  "talk_teeth_1": [
+   "sundhed_teeth"
+  ],
+  "talk_teeth_2": [
+   "sundhed_teeth"
+  ],
+  "talk_teeth_3": [
+   "sundhed_kids_0_5"
+  ],
+  "qa_toothache": [
+   "sundhed_toothache"
+  ]
+ }
+}

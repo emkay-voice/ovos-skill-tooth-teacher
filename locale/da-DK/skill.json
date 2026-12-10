@@ -1,0 +1,29 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Tandlærer",
+ "description": "Ikke gennemset endnu. Børstemakkeren: to minutters tandbørstning med musik, nedtælling og en mund, der viser, hvor du skal børste – og en lærer om tænder, bakterier og sukker. Teksterne er ikke gennemset af en tandlæge endnu.",
+ "examples": [
+  "Lad os børste tænder.",
+  "Start børstemakkeren.",
+  "Lær mig om tænder.",
+  "Fortæl mig om bakterier og sukker.",
+  "Hvor længe skal man børste tænder?",
+  "Hvornår får man voksentænder?",
+  "Hvad er fluor?",
+  "Hvor mange gange har jeg børstet tænder?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

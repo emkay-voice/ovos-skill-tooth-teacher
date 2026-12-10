@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-tooth-teacher"
+version = "0.1.0a1"
+description = "Alpha – not reviewed yet: the texts have not been read through by a dentist or dental hygienist. A brushing buddy (two minutes with music, a countdown and a mouth that lights up where to brush) and a teacher about teeth, bacteria and sugar, with sourced advice for your country. Made for Emkay, works on any OpenVoiceOS."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "education", "teacher", "kids", "family", "teeth", "toothbrushing", "dental health"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-teacher-core[skill]>=0.1.0a41",
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-tooth-teacher"
+Issues = "https://github.com/emkay-voice/ovos-skill-tooth-teacher/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-tooth-teacher.emkay-voice" = "ovos_skill_tooth_teacher:ToothTeacherSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_tooth_teacher", "ovos_skill_tooth_teacher.engines"]
+
+[tool.setuptools.package-dir]
+ovos_skill_tooth_teacher = ""
+"ovos_skill_tooth_teacher.engines" = "engines"
+
+[tool.setuptools.package-data]
+ovos_skill_tooth_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "*.json", "*.png", "*.svg"]

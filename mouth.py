@@ -1,0 +1,176 @@
+"""The tooth teacher's pictures: a friendly mouth that lights up where to brush.
+
+* **The brushing buddy** (``kind: "brush"``) – an open mouth seen as in a
+  mirror, the part being brushed glowing; beside it a clock that counts the
+  two minutes down, and a small tooth showing which side of the teeth to
+  brush now: the outside (towards the cheek), the inside (towards the tongue)
+  or the top you chew with.
+* Anything else is teacher-core's board – the line being said, written.
+
+Drawn as plain SVG with no filters, so it looks the same on every OVOS
+screen. No photos – only drawings.
+"""
+import math
+from html import escape
+from textwrap import wrap
+from typing import Optional
+
+from ovos_teacher_core import board as core
+
+from .buddy import PARTS, TOTAL
+
+FONT = 'font-family="DejaVu Sans, Arial, sans-serif"'
+LIPS = "#e8758c"
+INSIDE = "#4a1826"
+TONGUE = "#d65a72"
+TOOTH = "#f4f1ea"
+TOOTH_DIM = "#b9b4aa"
+GLOW = "#5ee0a0"          # the part to brush now
+SPARKLE = "#f5c518"
+
+W, H = 960, 600
+MOUTH = (300, 290)        # the mouth's middle
+RING = (735, 205, 118)    # the clock: middle and radius
+
+
+def _frame():
+    return [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">',
+            f'<rect width="{W}" height="{H}" fill="{core.BACKGROUND}"/>',
+            f'<rect x="16" y="16" width="{W - 32}" height="{H - 32}" rx="28" fill="{core.CARD}" '
+            f'stroke="{core.LINE}" stroke-width="3"/>']
+
+
+def _teeth(lit: Optional[str], all_lit: bool = False):
+    """Eight teeth up and eight down. Screen left is the brusher's left (a
+    mirror), so upper_left is the four upper teeth on the left."""
+    cx, cy = MOUTH
+    out = []
+    for row in ("upper", "lower"):
+        for i in range(8):
+            off = abs(i - 3.5)
+            x = cx + (i - 3.5) * 46 - 21
+            h = 62 - off * 5
+            side = "left" if i < 4 else "right"
+            on = all_lit or lit == f"{row}_{side}"
+            if row == "upper":
+                y = cy - 112 + off ** 2 * 2.6
+            else:
+                y = cy + 112 - off ** 2 * 2.6 - h
+            if on:
+                out.append(f'<rect x="{x - 7:.0f}" y="{y - 7:.0f}" width="56" height="{h + 14:.0f}" rx="18" '
+                           f'fill="{GLOW}" opacity="0.45"/>')
+            fill = TOOTH if (on or lit is None) else TOOTH_DIM
+            out.append(f'<rect x="{x:.0f}" y="{y:.0f}" width="42" height="{h:.0f}" rx="13" fill="{fill}" '
+                       f'stroke="{GLOW if on else "#00000033"}" stroke-width="{4 if on else 2}"/>')
+    return out
+
+
+def mouth(lit: Optional[str] = None, all_lit: bool = False):
+    """The open mouth, with ``lit`` ("upper_left" …) glowing."""
+    cx, cy = MOUTH
+    out = [f'<ellipse cx="{cx}" cy="{cy}" rx="250" ry="170" fill="{LIPS}"/>',
+           f'<ellipse cx="{cx}" cy="{cy}" rx="214" ry="134" fill="{INSIDE}"/>',
+           f'<ellipse cx="{cx}" cy="{cy + 70}" rx="130" ry="52" fill="{TONGUE}"/>',
+           # the middle line: left of it is your left
+           f'<line x1="{cx}" y1="{cy - 150}" x2="{cx}" y2="{cy + 150}" stroke="{core.DIM}" '
+           f'stroke-width="2" stroke-dasharray="6 8" opacity="0.5"/>']
+    out += _teeth(lit, all_lit)
+    if all_lit:
+        for x, y, r in ((cx - 190, cy - 140, 16), (cx + 200, cy - 120, 12), (cx + 170, cy + 150, 14),
+                        (cx - 160, cy + 140, 10)):
+            out.append(_star(x, y, r))
+    return out
+
+
+def _star(x, y, r):
+    pts = []
+    for k in range(8):
+        a = math.pi / 4 * k - math.pi / 2
+        rr = r if k % 2 == 0 else r * 0.38
+        pts.append(f"{x + rr * math.cos(a):.1f},{y + rr * math.sin(a):.1f}")
+    return f'<polygon points="{" ".join(pts)}" fill="{SPARKLE}"/>'
+
+
+def ring(seconds_left: float, text: str):
+    """The clock: a ring that empties as the two minutes go, with four marks
+    where a new part of the mouth begins."""
+    x, y, r = RING
+    length = 2 * math.pi * r
+    share = max(0.0, min(1.0, seconds_left / TOTAL))
+    out = [f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{core.LINE}" stroke-width="20"/>']
+    if share > 0.005:               # nothing left: no green dot at the top
+        out.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{GLOW}" stroke-width="20" '
+                   f'stroke-linecap="round" stroke-dasharray="{length * share:.1f} {length:.1f}" '
+                   f'transform="rotate(-90 {x} {y})"/>')
+    for k in range(len(PARTS)):
+        a = 2 * math.pi * k / len(PARTS) - math.pi / 2
+        out.append(f'<circle cx="{x + r * math.cos(a):.1f}" cy="{y + r * math.sin(a):.1f}" r="5" '
+                   f'fill="{core.CARD}"/>')
+    out.append(f'<text x="{x}" y="{y + 26}" {FONT} font-size="76" font-weight="bold" fill="{core.TEXT}" '
+               f'text-anchor="middle">{escape(text)}</text>')
+    return out
+
+
+def tooth(surface: Optional[str], name: str = ""):
+    """A small back tooth from the side: the cheek on the left, the tongue on
+    the right. The side to brush now glows."""
+    x, y = RING[0], 400
+    crown = (f'M{x - 52},{y - 10} Q{x - 54},{y - 46} {x - 30},{y - 50} Q{x - 16},{y - 36} {x},{y - 48} '
+             f'Q{x + 16},{y - 36} {x + 30},{y - 50} Q{x + 54},{y - 46} {x + 52},{y - 10} '
+             f'L{x + 40},{y + 28} Q{x + 34},{y + 70} {x + 18},{y + 74} L{x + 8},{y + 34} '
+             f'L{x - 8},{y + 34} L{x - 18},{y + 74} Q{x - 34},{y + 70} {x - 40},{y + 28} Z')
+    out = [f'<path d="{crown}" fill="{TOOTH}" stroke="#00000044" stroke-width="2"/>']
+    edges = {"outside": f'M{x - 58},{y - 40} L{x - 58},{y + 20}',
+             "inside": f'M{x + 58},{y - 40} L{x + 58},{y + 20}',
+             "chewing": f'M{x - 34},{y - 62} Q{x},{y - 70} {x + 34},{y - 62}'}
+    if surface in edges:
+        out.append(f'<path d="{edges[surface]}" fill="none" stroke="{GLOW}" stroke-width="12" '
+                   f'stroke-linecap="round"/>')
+    if name:
+        out.append(f'<text x="{x}" y="{y + 100}" {FONT} font-size="30" font-weight="bold" fill="{GLOW}" '
+                   f'text-anchor="middle">{escape(name)}</text>')
+    return out
+
+
+def _current(text: str):
+    """The line being said, at the bottom, two lines at most."""
+    rows = wrap(text or "", 54)[:2]
+    y = H - 40 - 40 * (len(rows) - 1)
+    return [f'<text x="{W / 2}" y="{y + 40 * i}" {FONT} font-size="30" font-weight="bold" '
+            f'fill="{core.ACCENT}" text-anchor="middle">{escape(r)}</text>' for i, r in enumerate(rows)]
+
+
+def brush(drawing: dict, current: str = "") -> str:
+    """The brushing buddy's screen. ``drawing``: ``state`` (ready, brushing,
+    done), ``part``, ``surface``, ``left`` (seconds), ``clock`` ("1:45"),
+    ``part_name`` and ``surface_name`` (written in the learner's language)."""
+    state = drawing.get("state", "brushing")
+    out = _frame()
+    if state == "done":
+        out += mouth(all_lit=True)
+        out += ring(0, drawing.get("clock", "0:00"))
+        out.append(f'<text x="{RING[0]}" y="440" {FONT} font-size="44" font-weight="bold" fill="{SPARKLE}" '
+                   f'text-anchor="middle">{escape(drawing.get("done_name", ""))}</text>')
+    elif state == "ready":
+        out += mouth()
+        out += ring(TOTAL, drawing.get("clock", "2:00"))
+    else:
+        out += mouth(drawing.get("part"))
+        out += ring(float(drawing.get("left", 0)), drawing.get("clock", ""))
+        out += tooth(drawing.get("surface"), drawing.get("surface_name", ""))
+        if drawing.get("part_name"):
+            out.append(f'<text x="{MOUTH[0]}" y="64" {FONT} font-size="34" font-weight="bold" '
+                       f'fill="{core.TEXT}" text-anchor="middle">{escape(drawing["part_name"])}</text>')
+    if drawing.get("source_label"):        # where the advice being said comes from
+        out.append(f'<text x="{W / 2}" y="{H - 96}" {FONT} font-size="20" fill="{core.DIM}" '
+                   f'text-anchor="middle">{escape(drawing["source_label"])}</text>')
+    out += _current(current)
+    out.append("</svg>")
+    return "".join(out)
+
+
+def svg(board: dict) -> str:
+    drawing = board.get("drawing") or {}
+    if drawing.get("kind") == "brush":
+        return brush(drawing, board.get("current") or "")
+    return core.svg(board)

@@ -1,0 +1,1237 @@
+{
+ "_about": "Every text the tooth teacher says or shows, and whether a dentist or dental hygienist has read it through. A text is reviewed when it has reviewed: true, a reviewer ('by') and a date. Languages other than da-DK and en-US are machine translated ('note'). Releases other than alphas are blocked, and the store shows 'Not reviewed yet', until every text in every language is reviewed (the workflow's 'reviewed' job, tests/test_tooth.py).",
+ "da-DK": {
+  "ask_adult_teeth.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_fluoride.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_how_long.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_toothpaste.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_why_holes.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_busy.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_chewing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_done.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_done_written.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_go.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_halfway.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_inside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_part_lower_left.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_part_lower_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_part_upper_left.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_part_upper_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_ready.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_ready_quiet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_spit.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_spit_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_spit_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_stopped.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week_all.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week_one.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_other.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_brushing_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_sugar_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_teeth_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "controlpanel.json": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "demo.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "explain.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_brushing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_false.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_false.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_true.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_true.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "part_lower_left.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "part_lower_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "part_upper_left.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "part_upper_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress_talked.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_bacteria_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_brush_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_milk_teeth_matter.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_more_adult_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_often_sweets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_rinse_after.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_see_bacteria.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teeth_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_two_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_adult_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_fluoride.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_fluoride_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_fluoride_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_offer_buddy.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_offer_talk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothache.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothache_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_why_holes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "questions_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "skill.json": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_bacteria_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_brush_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_brush_alone_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_brush_alone_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_milk_teeth_matter.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_more_adult_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_often_sweets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_rinse_after.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_rinse_after_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_rinse_after_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_see_bacteria.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teeth_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "subject.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "subject.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "surface_chewing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "surface_inside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "surface_outside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_1_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_1_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_3_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_3_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_sugar_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_sugar_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_sugar_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teeth_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teeth_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teeth_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "toothache.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_brushing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_brushing.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_sugar.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teeth.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  }
+ },
+ "en-US": {
+  "ask_adult_teeth.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_fluoride.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_how_long.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_toothpaste.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "ask_why_holes.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_busy.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_chewing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_done.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_done_written.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_go.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_halfway.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_inside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_part_lower_left.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_part_lower_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_part_upper_left.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_part_upper_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_ready.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_ready_quiet.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_spit.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_spit_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_spit_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_stopped.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week_all.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_week_one.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_other.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "chose_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_brushing_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_sugar_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "close_teeth_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "controlpanel.json": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "demo.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "explain.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_brushing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "hint_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "lesson.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_false.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_false.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_true.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "opt_true.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "part_lower_left.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "part_lower_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "part_upper_left.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "part_upper_right.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "progress_talked.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_bacteria_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_brush_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_milk_teeth_matter.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_more_adult_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_often_sweets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_rinse_after.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_see_bacteria.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_teeth_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_two_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_adult_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_fluoride.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_fluoride_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_fluoride_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_offer_buddy.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_offer_talk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_source.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothache.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothache_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_why_holes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "questions_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "skill.json": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_bacteria_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_brush_alone.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_brush_alone_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_brush_alone_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_milk_teeth_matter.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_more_adult_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_often_sweets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_rinse_after.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_rinse_after_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_rinse_after_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_see_bacteria.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_teeth_change.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "subject.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "subject.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "surface_chewing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "surface_inside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "surface_outside.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_1_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_1_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_3_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_3_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4_dk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_sugar_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_sugar_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_sugar_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teeth_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teeth_2.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_teeth_3.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "toothache.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_brushing.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_brushing.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_sugar.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teeth.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "topic_teeth.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  }
+ }
+}
