@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "Det stämmer. Barn- och ungdomstandvården är gratis tills man fyller 22, och man blir kallad automatiskt.",
  "step_why_free_dental_gb.dialog": "Det stämmer. Det är gratis om du är under 18, eller under 19 och studerar på heltid.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "emalj",
+ "layer_dentine.dialog": "tandben",
+ "layer_pulp.dialog": "pulpa",
+ "layer_gum.dialog": "tandkött",
+ "q_braces_only_looks.dialog": "Sant eller falskt: Tandställning är bara till för att tänderna ska se finare ut.",
+ "step_why_braces_only_looks.dialog": "Det är falskt. Det kan också handla om hur tänder och käkar fungerar. I Danmark har många barn tänder som står lite snett, och ungefär vart fjärde behöver tandreglering. Tandläkaren håller koll på det.",
+})

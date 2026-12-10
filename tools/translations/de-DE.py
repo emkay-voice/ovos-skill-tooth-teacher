@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "Das ist richtig. Die Kinder- und Jugendzahnpflege ist kostenlos, bis man 22 wird, und man wird automatisch einbestellt.",
  "step_why_free_dental_gb.dialog": "Das ist richtig. Sie ist kostenlos, wenn du unter 18 bist oder unter 19 und in Vollzeit zur Schule gehst.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "Zahnschmelz",
+ "layer_dentine.dialog": "Zahnbein",
+ "layer_pulp.dialog": "Zahnmark",
+ "layer_gum.dialog": "Zahnfleisch",
+ "q_braces_only_looks.dialog": "Richtig oder falsch: Eine Zahnspange ist nur dafür da, dass die Zähne schöner aussehen.",
+ "step_why_braces_only_looks.dialog": "Das ist falsch. Es kann auch darum gehen, wie Zähne und Kiefer funktionieren. In Dänemark haben viele Kinder leicht schiefe Zähne, und etwa jedes vierte braucht eine Zahnspange. Die Zahnarztpraxis behält das im Blick.",
+})

@@ -68,6 +68,7 @@ STATEMENTS = {
         "only_when_pain": False,        # "you only need the dentist when something hurts"
         "wisdom_everyone": False,       # "everyone gets four wisdom teeth"
         "free_dental": True,            # "children can see the dentist for free" (the country's rule)
+        "braces_only_looks": False,     # "braces are only there to look nicer"
     },
 }
 
@@ -77,6 +78,20 @@ COUNTRY_STEPS = {"rinse_after", "two_minutes", "brush_alone", "more_paste_better
 
 #: statements whose question itself is the country's (``q_<statement>_<cc>``)
 COUNTRY_QUESTIONS = {"free_dental"}
+
+#: what the screen shows for a statement: the tooth cut through, the layer lit (mouth.layers)
+DRAWINGS = {
+    "enamel_hardest": {"kind": "layers", "lit": ["enamel"]},
+    "nerve_inside": {"kind": "layers", "lit": ["pulp"]},
+    "enamel_grows_back": {"kind": "layers", "lit": ["enamel"]},
+}
+
+#: talk lines with the tooth cut through on the screen, and the layers they are about
+TALK_DRAWINGS = {
+    "talk_inside_tooth_1": ["enamel"],
+    "talk_inside_tooth_2": ["dentine", "pulp"],
+    "talk_inside_tooth_3": ["enamel"],
+}
 
 #: topic -> level
 LEVEL = {**{t: 1 for t in ("teeth", "sugar", "brushing")},
@@ -118,7 +133,7 @@ class Statements(Engine):
         answer = "true" if STATEMENTS[self.id][statement] else "false"
         return Problem(question=statement, answer=answer, kind=CHOICE, choices=["true", "false"],
                        data={"statement": statement, "answer": answer},
-                       display="",
+                       display="", drawing=dict(DRAWINGS[statement]) if statement in DRAWINGS else None,
                        steps=[Step("why_" + statement)],
                        hints=[Step("hint_" + self.id)])
 

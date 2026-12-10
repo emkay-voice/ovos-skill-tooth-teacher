@@ -18,3 +18,10 @@
 {"utterance": "jeg har tannverk", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
 {"utterance": "jeg har vondt i en tann", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
 {"utterance": "jeg har vondt i tennene", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "lær meg om inni en tann", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "fortell meg om fluor", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "la oss snakke om syre", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "jeg vil lære om tannkjøtt", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lær meg om tannkjøttsykdommer", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "fortell meg om energidrikk", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "la oss snakke om tannlegen", "lang": "nb-NO", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

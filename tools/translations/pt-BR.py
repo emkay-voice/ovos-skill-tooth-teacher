@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "É verdade. O atendimento odontológico de crianças e jovens é gratuito até os 22 anos, e você é chamado automaticamente.",
  "step_why_free_dental_gb.dialog": "É verdade. É de graça se você tem menos de 18 anos, ou menos de 19 e estuda em tempo integral.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "esmalte",
+ "layer_dentine.dialog": "dentina",
+ "layer_pulp.dialog": "polpa",
+ "layer_gum.dialog": "gengiva",
+ "q_braces_only_looks.dialog": "Verdadeiro ou falso: O aparelho nos dentes serve só para deixar os dentes mais bonitos.",
+ "step_why_braces_only_looks.dialog": "É falso. Também pode ter a ver com o funcionamento dos dentes e da mandíbula. Na Dinamarca, muitas crianças têm os dentes um pouco tortos, e cerca de uma em cada quatro precisa de aparelho. O dentista fica de olho.",
+})

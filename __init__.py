@@ -52,7 +52,7 @@ from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
 from . import advice, buddy, mouth, sugar
-from .engines import COUNTRY_QUESTIONS, LEVEL, STATEMENTS, TOPICS, all_engines, level_for
+from .engines import COUNTRY_QUESTIONS, LEVEL, TALK_DRAWINGS, STATEMENTS, TOPICS, all_engines, level_for
 
 #: the jam band's styles for brushing: lively, steady, not too loud
 BRUSH_MUSIC = {
@@ -91,9 +91,18 @@ class ToothTalk(Talk):
                          sources=sources.cite)
 
     def say_text(self, key, data=None):
+        if key in TALK_DRAWINGS:                # the tooth cut through, the layer talked about lit
+            self.board.drawing = self._labelled({"kind": "layers", "lit": TALK_DRAWINGS[key]})
         super().say_text(advice.key_for(key, self.country, self.r.has), data)
 
+    def _labelled(self, drawing):
+        """A drawing of the tooth's layers, with their names in this language."""
+        if drawing and drawing.get("kind") == "layers":
+            drawing = {**drawing, "labels": {x: self.r.line("layer_" + x) for x in mouth.LAYERS}}
+        return drawing
+
     def question(self, p):
+        self.board.drawing = self._labelled(self.board.drawing)
         """A few questions are the country's own ("free until 22" in Denmark)."""
         if p.question in COUNTRY_QUESTIONS:
             return self.r.pair(advice.key_for("q_" + p.question, self.country, self.r.has), p.data)

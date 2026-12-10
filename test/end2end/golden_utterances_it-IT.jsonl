@@ -18,3 +18,10 @@
 {"utterance": "ho mal di denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
 {"utterance": "mi fa male un dente", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
 {"utterance": "mi fanno male i denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "insegnami dentro un dente", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parlami di fluoro", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parliamo di acido", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "voglio imparare gengive", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "insegnami malattie delle gengive", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parlami di bevande energetiche", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parliamo di andare dal dentista", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

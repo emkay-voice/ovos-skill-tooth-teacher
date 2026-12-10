@@ -18,3 +18,10 @@
 {"utterance": "tenho dor de dentes", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
 {"utterance": "dói-me um dente", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
 {"utterance": "doem-me os dentes", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "ensina-me sobre por dentro de um dente", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "fala-me de flúor", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "vamos falar de ácido", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "quero aprender sobre gengivas", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "ensina-me sobre doenças das gengivas", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "fala-me de bebidas energéticas", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "vamos falar de ir ao dentista", "lang": "pt-PT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}

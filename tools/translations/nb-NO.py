@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "Det er riktig. Barne- og ungdomstannplejen er gratis til man fyller 22, og man blir innkalt automatisk.",
  "step_why_free_dental_gb.dialog": "Det er riktig. Det er gratis hvis du er under 18, eller under 19 og går på skole på heltid.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "emalje",
+ "layer_dentine.dialog": "tannben",
+ "layer_pulp.dialog": "pulpa",
+ "layer_gum.dialog": "tannkjøtt",
+ "q_braces_only_looks.dialog": "Riktig eller galt: Tannregulering er bare for at tennene skal se finere ut.",
+ "step_why_braces_only_looks.dialog": "Det er galt. Det kan også handle om hvordan tenner og kjever fungerer. I Danmark har mange barn tenner som står litt skjevt, og omtrent hvert fjerde trenger tannregulering. Tannlegen holder øye med det.",
+})

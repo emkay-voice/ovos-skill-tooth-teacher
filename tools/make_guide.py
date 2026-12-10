@@ -172,7 +172,14 @@ def topics_page():
         if LEVEL[eid] != level:
             level = LEVEL[eid]
             out += [f"## Level {level} ({ages[level]})", ""]
-        out += [f"### {line('topic_' + eid).capitalize()}", "", "| Where | What is said | Source |", "|---|---|---|"]
+        out += [f"### {line('topic_' + eid).capitalize()}", ""]
+        if eid == "inside_tooth":
+            labels = {x: line("layer_" + x) for x in mouth.LAYERS}
+            out += ["On the screen, the tooth is cut through, and the layer talked about lights up:", "",
+                    picture("layers", mouth.layers({"kind": "layers", "lit": ["dentine", "pulp"], "labels": labels},
+                                                   line("talk_inside_tooth_2"), line("topic_inside_tooth").capitalize()),
+                            "A tooth cut through, the dentine and the pulp lit"), ""]
+        out += ["| Where | What is said | Source |", "|---|---|---|"]
         for key in numbered("talk_" + eid):
             for where, text, src in versions(key):
                 out.append(f"| {where} | {text} | {src} |")

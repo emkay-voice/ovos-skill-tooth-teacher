@@ -1,4 +1,4 @@
 # Level 3, "going to the dentist" (13 years and up): every statement in one level
 - id: level_3
   grade: g7
-  params: {statements: [only_when_pain, wisdom_everyone, free_dental]}
+  params: {statements: [only_when_pain, wisdom_everyone, free_dental, braces_only_looks]}

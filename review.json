@@ -517,6 +517,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -608,6 +632,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -914,6 +944,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -2149,6 +2185,26 @@
    "by": null,
    "date": null
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -2225,6 +2281,11 @@
    "date": null
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2480,6 +2541,11 @@
    "date": null
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -3667,6 +3733,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -3758,6 +3848,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -4064,6 +4160,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -5299,6 +5401,26 @@
    "by": null,
    "date": null
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -5375,6 +5497,11 @@
    "date": null
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -5630,6 +5757,11 @@
    "date": null
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -6817,6 +6949,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -6908,6 +7064,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -7214,6 +7376,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -8535,6 +8703,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -8626,6 +8818,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -8932,6 +9130,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -10253,6 +10457,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -10344,6 +10572,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -10650,6 +10884,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -11971,6 +12211,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -12062,6 +12326,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -12368,6 +12638,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -13689,6 +13965,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -13780,6 +14080,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -14086,6 +14392,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -15407,6 +15719,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -15498,6 +15834,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -15804,6 +16146,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -17125,6 +17473,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -17216,6 +17588,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -17522,6 +17900,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -18843,6 +19227,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -18934,6 +19342,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -19240,6 +19654,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -20561,6 +20981,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -20652,6 +21096,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -20958,6 +21408,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -22279,6 +22735,30 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "layer_dentine.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_enamel.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_gum.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "layer_pulp.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "lesson.intent": {
    "reviewed": false,
    "by": null,
@@ -22370,6 +22850,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "q_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -22676,6 +23162,12 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_bleeding_stop.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_braces_only_looks.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,

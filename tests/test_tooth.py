@@ -374,3 +374,18 @@ def test_level_2_and_3_advice_is_sourced_per_country():
     for key in ("talk_fluoride_2", "talk_gums_2", "talk_dentist_2"):
         for c in advice.COUNTRIES:
             assert src.cite(f"{key}_{c}"), (key, c)
+
+
+def test_inside_a_tooth_is_drawn_with_the_layer_lit(skill, monkeypatch):
+    from ovos_skill_tooth_teacher.engines import TALK_DRAWINGS
+    monkeypatch.setattr(ToothTeacherSkill, "lang", property(lambda self: "da-DK"))
+    p = skill.engines["inside_tooth"].problem("nerve_inside")
+    assert p.drawing == {"kind": "layers", "lit": ["pulp"]}
+    talk = tooth.ToothTalk(skill._teacher(), {"name": "Sonia"}, "inside_tooth", "dk", skill.sources,
+                           skill.covered, questions=[p])
+    talk.board.clear("inde i en tand", p.drawing)
+    talk.question(p)
+    assert talk.board.drawing["labels"]["pulp"] == "tandnerve"
+    svg = mouth.svg(talk.board.snapshot("Inde i hver tand er der nerver."))
+    assert "tandnerve" in svg and mouth.GLOW in svg
+    assert set(TALK_DRAWINGS) <= {f"talk_inside_tooth_{n}" for n in range(1, 4)}

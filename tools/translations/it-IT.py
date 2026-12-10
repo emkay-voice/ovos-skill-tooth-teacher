@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "È vero. Le cure dentali per bambini e ragazzi sono gratuite fino a 22 anni, e si viene chiamati automaticamente.",
  "step_why_free_dental_gb.dialog": "È vero. Sono gratuite se hai meno di 18 anni, o meno di 19 e studi a tempo pieno.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "smalto",
+ "layer_dentine.dialog": "dentina",
+ "layer_pulp.dialog": "polpa",
+ "layer_gum.dialog": "gengiva",
+ "q_braces_only_looks.dialog": "Vero o falso: L'apparecchio per i denti serve solo a renderli più belli.",
+ "step_why_braces_only_looks.dialog": "È falso. Può riguardare anche come funzionano denti e mascelle. In Danimarca molti bambini hanno i denti un po' storti, e circa uno su quattro ha bisogno dell'apparecchio. Il dentista lo tiene d'occhio.",
+})

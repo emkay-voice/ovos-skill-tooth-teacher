@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "C'est vrai. Les soins dentaires des enfants et des jeunes sont gratuits jusqu'à 22 ans, et on est convoqué automatiquement.",
  "step_why_free_dental_gb.dialog": "C'est vrai. C'est gratuit si tu as moins de 18 ans, ou moins de 19 ans et que tu es scolarisé à temps plein.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "émail",
+ "layer_dentine.dialog": "dentine",
+ "layer_pulp.dialog": "pulpe",
+ "layer_gum.dialog": "gencive",
+ "q_braces_only_looks.dialog": "Vrai ou faux : Un appareil dentaire sert seulement à avoir de plus jolies dents.",
+ "step_why_braces_only_looks.dialog": "C'est faux. Ça peut aussi concerner la façon dont les dents et les mâchoires fonctionnent. Au Danemark, beaucoup d'enfants ont des dents un peu de travers, et environ un sur quatre a besoin d'un appareil. Le dentiste surveille ça.",
+})

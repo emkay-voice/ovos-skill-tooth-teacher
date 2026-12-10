@@ -73,6 +73,10 @@ Each topic is a calm talk: a few sentences, each with its source written under i
 
 ### Inside a tooth
 
+On the screen, the tooth is cut through, and the layer talked about lights up:
+
+![A tooth cut through, the dentine and the pulp lit](screens/layers.png)
+
 | Where | What is said | Source |
 |---|---|---|
 | everywhere | A tooth is built in layers. On the outside is the enamel – the hardest thing in your whole body. | [sundhed.dk – Tænder (Patienthåndbogen)](https://www.sundhed.dk/borger/patienthaandbogen/oere-naese-hals/om-oere-naese-og-hals/taender/), checked 2026-12-10 |
@@ -202,5 +206,6 @@ Each topic is a calm talk: a few sentences, each with its source written under i
 | You only need to see the dentist when something hurts. | false | That's false. Gum disease, for example, can be there without hurting. Check-ups find it early. |
 | Everyone gets four wisdom teeth. | false | That's false. Many people are born without one or more of them, and some never come all the way through. The dentist keeps an eye on them. |
 | *Denmark:* In Denmark the dentist is free until you turn 22.<br>*the United Kingdom:* In England, NHS dental treatment is free for everyone under 18.<br>*anywhere else:* In some countries children and young people can see the dentist for free. | true | *Denmark:* That's true. Child and youth dental care is free until you turn 22, and you're called in automatically.<br>*the United Kingdom:* That's true. It's free if you're under 18, or under 19 and in full-time education.<br>*anywhere else:* That's true. It differs from country to country – ask a grown-up how it works where you live. |
+| Braces are only there to make your teeth look nicer. | false | That's false. They can also be about how your teeth and jaws work. In Denmark many children's teeth are a little crooked, and about one in four needs braces. The dentist keeps an eye on it. |
 
 > So remember: go to check-ups even when nothing hurts – the dentist would rather find things early.

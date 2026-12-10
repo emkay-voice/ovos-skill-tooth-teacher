@@ -31,3 +31,4 @@ Every piece of advice the teacher gives names its source and the day it was chec
 | nidirect | [Gum disease](https://www.nidirect.gov.uk/conditions/gum-disease) | 2026-12-10 |
 | Oral Health Foundation | [Dental erosion](https://www.dentalhealth.org/dental-erosion) | 2026-12-10 |
 | Guy's and St Thomas' NHS | [Wisdom teeth](https://guysandstthomas.nhs.uk/health-information/wisdom-teeth) | 2026-12-10 |
+| Lex | [Tandregulering (Den Store Danske)](https://lex.dk/tandregulering) | 2026-12-10 |

@@ -226,8 +226,82 @@ def sugar(drawing: dict, current: str = "", title: str = "") -> str:
     return "".join(out)
 
 
+#: inside a tooth: the layers, outside in, and their colours
+LAYERS = ("enamel", "dentine", "pulp", "gum")
+ENAMEL, DENTINE, PULP, GUM, BONE = "#fbfaf6", "#efd9a8", "#e06a7a", "#f19aa8", "#d9cbb4"
+
+
+def _tooth_shape(x, y, s):
+    """A back tooth from the front, ``s`` times its size: crown on top, two
+    roots down into the jaw. (x, y) is the top of the crown's middle."""
+    def p(dx, dy):
+        return f"{x + dx * s:.0f},{y + dy * s:.0f}"
+    return (f"M{p(-120, 70)} Q{p(-128, 0)} {p(-80, -4)} Q{p(-40, 20)} {p(0, 0)} Q{p(40, 20)} {p(80, -4)} "
+            f"Q{p(128, 0)} {p(120, 70)} L{p(104, 170)} Q{p(98, 330)} {p(66, 372)} Q{p(42, 360)} {p(30, 210)} "
+            f"L{p(-30, 210)} Q{p(-42, 360)} {p(-66, 372)} Q{p(-98, 330)} {p(-104, 170)} Z")
+
+
+def layers(drawing: dict, current: str = "", title: str = "") -> str:
+    """A tooth cut through: enamel outside, dentine under it, the pulp with
+    nerves and blood vessels in the middle, the gum and the jaw around the
+    roots. ``lit`` is the layer (or layers) talked about now; ``labels`` are
+    the names in the listener's language."""
+    lit = drawing.get("lit") or []
+    lit = [lit] if isinstance(lit, str) else list(lit)
+    names = drawing.get("labels") or {}
+    x, y = 300, 122
+    out = _frame()
+    if title:
+        out.append(f'<text x="{W / 2}" y="78" {FONT} font-size="38" font-weight="bold" fill="{core.TEXT}" '
+                   f'text-anchor="middle">{escape(title)}</text>')
+    # the jaw and the gum around the roots
+    out.append(f'<rect x="{x - 200}" y="{y + 250}" width="400" height="126" rx="24" fill="{BONE}"/>')
+    out.append(f'<path d="M{x - 200},{y + 250} Q{x - 150},{y + 180} {x - 110},{y + 190} L{x + 110},{y + 190} '
+               f'Q{x + 150},{y + 180} {x + 200},{y + 250} Z" fill="{GUM}" '
+               f'stroke="{GLOW if "gum" in lit else "none"}" stroke-width="8"/>')
+    # enamel only on the crown: drawn as the whole tooth, then dentine over it lower down
+    on = "dentine" in lit
+    out.append(f'<path d="{_tooth_shape(x, y, 1.0)}" fill="{DENTINE}" stroke="{GLOW if on else "#00000055"}" '
+               f'stroke-width="{9 if on else 3}"/>')
+    crown = (f'M{x - 120},{y + 70} Q{x - 128},{y} {x - 80},{y - 4} Q{x - 40},{y + 20} {x},{y} '
+             f'Q{x + 40},{y + 20} {x + 80},{y - 4} Q{x + 128},{y} {x + 120},{y + 70} L{x + 112},{y + 120} '
+             f'Q{x},{y + 100} {x - 112},{y + 120} Z')
+    inner = (f'M{x - 96},{y + 74} Q{x - 100},{y + 26} {x - 70},{y + 22} Q{x - 36},{y + 40} {x},{y + 24} '
+             f'Q{x + 36},{y + 40} {x + 70},{y + 22} Q{x + 100},{y + 26} {x + 96},{y + 74} L{x + 92},{y + 112} '
+             f'Q{x},{y + 94} {x - 92},{y + 112} Z')
+    out.append(f'<path d="{crown}" fill="{ENAMEL}" stroke="{GLOW if "enamel" in lit else "#00000055"}" '
+               f'stroke-width="{9 if "enamel" in lit else 3}"/>')
+    out.append(f'<path d="{inner}" fill="{DENTINE}"/>')
+    # the pulp: a chamber in the middle and a canal down each root
+    pulp = (f'M{x - 50},{y + 150} Q{x - 54},{y + 92} {x - 30},{y + 88} Q{x},{y + 100} {x + 30},{y + 88} '
+            f'Q{x + 54},{y + 92} {x + 50},{y + 150} L{x + 76},{y + 330} L{x + 66},{y + 334} L{x + 42},{y + 196} '
+            f'Q{x},{y + 176} {x - 42},{y + 196} L{x - 66},{y + 334} L{x - 76},{y + 330} Z')
+    out.append(f'<path d="{pulp}" fill="{PULP}" stroke="{GLOW if "pulp" in lit else "none"}" stroke-width="8"/>')
+    for dx, colour in ((-8, "#c0303f"), (8, "#3a5fbf")):
+        out.append(f'<path d="M{x + dx * 0.3 - 71},{y + 326} L{x + dx * 0.3 - 46},{y + 170} Q{x + dx},{y + 112} '
+                   f'{x + dx * 0.3 + 46},{y + 170} L{x + dx * 0.3 + 71},{y + 326}" fill="none" stroke="{colour}" '
+                   f'stroke-width="3" opacity="0.8"/>')
+    # the names on the right, with a line to their layer
+    spots = {"enamel": (x + 108, y + 40), "dentine": (x + 80, y + 150), "pulp": (x + 20, y + 130),
+             "gum": (x + 160, y + 230)}
+    for i, layer in enumerate(LAYERS):
+        ty = 170 + i * 86
+        on = layer in lit
+        sx, sy = spots[layer]
+        out.append(f'<line x1="{sx}" y1="{sy}" x2="600" y2="{ty - 10}" stroke="{GLOW if on else core.DIM}" '
+                   f'stroke-width="{4 if on else 2}"/>')
+        out.append(f'<circle cx="{sx}" cy="{sy}" r="7" fill="{GLOW if on else core.DIM}"/>')
+        out.append(f'<text x="614" y="{ty}" {FONT} font-size="{40 if on else 32}" font-weight="bold" '
+                   f'fill="{GLOW if on else core.DIM}">{escape(names.get(layer, layer))}</text>')
+    out += _current(current)
+    out.append("</svg>")
+    return "".join(out)
+
+
 def svg(board: dict) -> str:
     drawing = board.get("drawing") or {}
+    if drawing.get("kind") == "layers":
+        return layers(drawing, board.get("current") or "", board.get("title") or "")
     if drawing.get("kind") == "brush":
         return brush(drawing, board.get("current") or "")
     if drawing.get("kind") == "sugar":

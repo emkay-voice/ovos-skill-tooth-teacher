@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "Egia da. Haur eta gazteen hortz-zaintza doakoa da 22 urte bete arte, eta automatikoki deitzen dizute.",
  "step_why_free_dental_gb.dialog": "Egia da. Doakoa da 18 urte baino gutxiago badituzu, edo 19 baino gutxiago eta lanaldi osoan ikasten baduzu.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "esmaltea",
+ "layer_dentine.dialog": "dentina",
+ "layer_pulp.dialog": "pulpa",
+ "layer_gum.dialog": "hortzoia",
+ "q_braces_only_looks.dialog": "Egia ala gezurra: Ortodontzia hortzak politago egoteko bakarrik da.",
+ "step_why_braces_only_looks.dialog": "Gezurra da. Hortzak eta masailezurrak nola dabiltzan ere izan daiteke. Danimarkan haur askok hortzak apur bat okertuta dituzte, eta lautik batek gutxi gorabehera ortodontzia behar du. Dentistak zaintzen du.",
+})

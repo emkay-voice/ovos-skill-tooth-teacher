@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "És vertader. L'atenció dental infantil i juvenil és gratuïta fins als 22 anys, i et citen automàticament.",
  "step_why_free_dental_gb.dialog": "És vertader. És gratuït si tens menys de 18 anys, o menys de 19 i estudies a temps complet.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "esmalt",
+ "layer_dentine.dialog": "dentina",
+ "layer_pulp.dialog": "polpa",
+ "layer_gum.dialog": "geniva",
+ "q_braces_only_looks.dialog": "Vertader o fals: L'ortodòncia només serveix perquè les dents es vegin més boniques.",
+ "step_why_braces_only_looks.dialog": "És fals. També pot tenir a veure amb com funcionen les dents i la mandíbula. A Dinamarca molts infants tenen les dents una mica tortes, i aproximadament un de cada quatre necessita ortodòncia. El dentista ho vigila.",
+})

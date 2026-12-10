@@ -162,6 +162,12 @@
    "title": "Wisdom teeth",
    "url": "https://guysandstthomas.nhs.uk/health-information/wisdom-teeth",
    "checked": "2026-12-10"
+  },
+  "lex_braces": {
+   "name": "Lex",
+   "title": "Tandregulering (Den Store Danske)",
+   "url": "https://lex.dk/tandregulering",
+   "checked": "2026-12-10"
   }
  },
  "texts": {
@@ -523,6 +529,9 @@
   ],
   "step_why_free_dental_gb": [
    "nhs_free_dental"
+  ],
+  "step_why_braces_only_looks": [
+   "lex_braces"
   ]
  }
 }

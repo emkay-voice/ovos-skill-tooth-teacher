@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "Es verdad. La atención dental infantil y juvenil es gratuita hasta los 22 años, y te citan automáticamente.",
  "step_why_free_dental_gb.dialog": "Es verdad. Es gratis si tienes menos de 18 años, o menos de 19 y estudias a tiempo completo.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "esmalte",
+ "layer_dentine.dialog": "dentina",
+ "layer_pulp.dialog": "pulpa",
+ "layer_gum.dialog": "encía",
+ "q_braces_only_looks.dialog": "Verdadero o falso: La ortodoncia solo sirve para que los dientes se vean más bonitos.",
+ "step_why_braces_only_looks.dialog": "Es falso. También puede tener que ver con cómo funcionan los dientes y la mandíbula. En Dinamarca muchos niños tienen los dientes un poco torcidos, y uno de cada cuatro más o menos necesita ortodoncia. El dentista lo vigila.",
+})

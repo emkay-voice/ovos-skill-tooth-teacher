@@ -284,3 +284,13 @@ T.update({
  "step_why_free_dental_dk.dialog": "Dat klopt. De tandzorg voor kinderen en jongeren is gratis tot je 22 wordt, en je wordt vanzelf opgeroepen.",
  "step_why_free_dental_gb.dialog": "Dat klopt. Het is gratis als je jonger bent dan 18, of jonger dan 19 en voltijds naar school gaat.",
 })
+
+# ---- the tooth's layers, and braces ----
+T.update({
+ "layer_enamel.dialog": "glazuur",
+ "layer_dentine.dialog": "tandbeen",
+ "layer_pulp.dialog": "pulpa",
+ "layer_gum.dialog": "tandvlees",
+ "q_braces_only_looks.dialog": "Waar of niet waar: Een beugel is er alleen om je tanden mooier te maken.",
+ "step_why_braces_only_looks.dialog": "Dat is niet waar. Het kan ook gaan om hoe je tanden en kaken werken. In Denemarken hebben veel kinderen een beetje scheve tanden, en ongeveer één op de vier heeft een beugel nodig. De tandarts houdt het in de gaten.",
+})
