@@ -9,7 +9,8 @@ Two parts, as in the plan (claude/tooth-teacher-plan.md):
   bus when it starts and ends.
 * **The teacher** – level 1 (about 3–7 years): your teeth, the bacteria and
   the sugar, and how you brush – a calm talk with "true or false?"
-  (teacher-core's Talk).
+  (teacher-core's Talk) – and "How much sugar?" (sugar.py), with the numbers
+  from the country's food table, a data package with its own licence.
 
 The rules:
 
@@ -42,11 +43,12 @@ from ovos_bus_client.message import Message
 from ovos_teacher_core import board as core_board
 from ovos_teacher_core.lesson import Talk
 from ovos_teacher_core.progress import TopicsProgress
-from ovos_teacher_core.skill import TeacherSkill
+from ovos_teacher_core.engine import CHOICE
+from ovos_teacher_core.skill import TeacherSkill, default_parse
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import advice, buddy, mouth
+from . import advice, buddy, mouth, sugar
 from .engines import STATEMENTS, TOPICS, all_engines
 
 #: the jam band's styles for brushing: lively, steady, not too loud
@@ -123,6 +125,7 @@ class ToothTeacherSkill(TeacherSkill):
         self.register_intent_file("brush.intent", self.handle_brush)
         self.register_intent_file("brush_week.intent", self.handle_brush_week)
         self.register_intent_file("toothache.intent", self.handle_toothache)
+        self.register_intent_file("sugar_game.intent", self.handle_sugar_game)
         # other skills (Day Plan's "brush teeth" step) start and stop the buddy
         self.add_event("ovos.tooth_teacher.brush.start", self.handle_brush_bus)
         self.add_event("ovos.tooth_teacher.brush.stop", lambda _: self.stop())
@@ -151,6 +154,16 @@ class ToothTeacherSkill(TeacherSkill):
 
     def draw_board(self, b):
         return mouth.svg(b)
+
+    def parse_answer(self, utterance, problem, lang):
+        """"Which has more sugar?": the food named ("saften", "the cola") –
+        the longest phrase wins; anything else as teacher-core hears it."""
+        if problem is not None and problem.kind == CHOICE and all(c in sugar.PORTIONS for c in problem.choices):
+            found = sorted(((self._said(utterance, "food_" + c, lang), c) for c in problem.choices), reverse=True)
+            if found[0][0] and found[0][0] != found[1][0]:
+                return found[0][1]
+            return None
+        return default_parse(utterance, problem, lang)
 
     # ---- the talks -------------------------------------------------------------
     def covered(self, learner: dict, topic: str):
@@ -225,12 +238,12 @@ class ToothTeacherSkill(TeacherSkill):
         self.bus.emit(message.response({"items": rows}))
 
     # ---- everyday questions in OVOS' common query ---------------------------------
-    def _said(self, utterance: str, name: str) -> int:
+    def _said(self, utterance: str, name: str, lang: Optional[str] = None) -> int:
         """How long the longest phrase of ``name``.voc in ``utterance`` is (0: none)."""
         import re
         text = " " + " ".join(re.sub(r"[^\w\s]", " ", (utterance or "").lower()).split()) + " "
         best = 0
-        for phrase in self.voc_list(name, self.lang) or []:
+        for phrase in self.voc_list(name, lang or self.lang) or []:
             phrase = " ".join(re.sub(r"[^\w\s]", " ", phrase.lower()).split())
             if phrase and f" {phrase} " in text:
                 best = max(best, len(phrase))
@@ -250,7 +263,19 @@ class ToothTeacherSkill(TeacherSkill):
 
     def answer_question(self, utterance: str):
         """"Hvor længe skal man børste tænder?", "hvad er fluor?": a short answer
-        with its source, and an offer to brush or to talk more."""
+        with its source, and an offer to brush or to talk more. "Hvor meget
+        sukker er der i en cola?": the grams and the cubes, from the food table."""
+        about_sugar = self._said(utterance, "ask_sugar")
+        if about_sugar:
+            food = self._food_in(utterance)
+            a = sugar.amount(food, self.country(), self.lang) if food else None
+            if a:
+                r = self._r()
+                line = r.line("sugar_answer", {"food": r.line("food_" + food), "grams": int(a.sugar + 0.5),
+                                               "cubes": r.line("sugar_cubes_one" if a.cubes == 1 else "sugar_cubes",
+                                                               {"cubes": a.cubes})})
+                line = sugar._cap(line) + " " + r.line("qa_source", {"sources": a.credit_name})
+                return {"answer": line, "conf": 0.9, "offer": "qa_offer_sugar", "then": "sugar", "food": food}
         best, found = 0, None
         for voc, entry in QUESTIONS.items():
             n = self._said(utterance, voc)
@@ -265,9 +290,19 @@ class ToothTeacherSkill(TeacherSkill):
             data["offer_data"] = {"topic": r.line("topic_" + then)}
         return data
 
+    def _food_in(self, utterance: str) -> Optional[str]:
+        best, found = 0, None
+        for food in sugar.PORTIONS:
+            n = self._said(utterance, "food_" + food)
+            if n > best:
+                best, found = n, food
+        return found
+
     def after_answer(self, data: dict):
         then = data.get("then")
-        if then == "brush":
+        if then == "sugar":
+            self.start_sugar(data.get("food"))
+        elif then == "brush":
             self.start_brushing("asked")
         elif then in self.engines:
             self.start_talk(then)
@@ -276,6 +311,14 @@ class ToothTeacherSkill(TeacherSkill):
         """Toothache, a broken or knocked-out tooth: never a diagnosis – a
         grown-up, and the dentist."""
         self.say(self._sourced(self._key("qa_toothache")))
+
+    # ---- how much sugar? ------------------------------------------------------------
+    def handle_sugar_game(self, message):
+        self.start_sugar(self._food_in(message.data.get("utterance", "")))
+
+    def start_sugar(self, first: Optional[str] = None):
+        """The game: nothing about it is kept, so nobody is asked their name."""
+        self.run(sugar.SugarGame(self._teacher(), self.country(), self.lang, first=first))
 
     # ---- the brushing buddy ----------------------------------------------------------
     def handle_brush(self, message):

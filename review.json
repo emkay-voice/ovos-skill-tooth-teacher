@@ -16,6 +16,11 @@
    "by": null,
    "date": null
   },
+  "ask_sugar.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "ask_toothpaste.voc": {
    "reviewed": false,
    "by": null,
@@ -181,6 +186,166 @@
    "by": null,
    "date": null
   },
+  "food_apple_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_apple_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_cake.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_cake.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_chocolate.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_chocolate.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_chocolate_milk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_chocolate_milk.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_cornflakes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_cornflakes.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_diet_fizzy_drink.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_diet_fizzy_drink.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_energy_drink.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_energy_drink.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_fizzy_drink.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_fizzy_drink.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_fruit_yoghurt.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_fruit_yoghurt.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_honey.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_honey.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_ice_cream.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_ice_cream.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_ketchup.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_ketchup.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_orange_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_orange_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_raisins.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_raisins.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_squash.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_squash.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_sweets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_sweets.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "hint_brushing.dialog": {
    "reviewed": false,
    "by": null,
@@ -341,6 +506,11 @@
    "by": null,
    "date": null
   },
+  "qa_offer_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "qa_offer_talk.dialog": {
    "reviewed": false,
    "by": null,
@@ -472,6 +642,126 @@
    "date": null
   },
   "subject.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_answer.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_ask.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_close.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_close_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_compare.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_compare_answer.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_compare_same.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_compare_title.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_cubes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_cubes_one.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_game.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_grams.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_it_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_lets_see.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_next_compare.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_no_data.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_numbers_from.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_spot_on.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_title.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_your_guess.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -633,6 +923,11 @@
    "by": null,
    "date": null
   },
+  "ask_sugar.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "ask_toothpaste.voc": {
    "reviewed": false,
    "by": null,
@@ -798,6 +1093,166 @@
    "by": null,
    "date": null
   },
+  "food_apple_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_apple_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_cake.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_cake.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_chocolate.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_chocolate.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_chocolate_milk.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_chocolate_milk.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_cornflakes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_cornflakes.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_diet_fizzy_drink.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_diet_fizzy_drink.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_energy_drink.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_energy_drink.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_fizzy_drink.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_fizzy_drink.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_fruit_yoghurt.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_fruit_yoghurt.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_honey.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_honey.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_ice_cream.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_ice_cream.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_ketchup.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_ketchup.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_orange_juice.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_orange_juice.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_raisins.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_raisins.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_squash.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_squash.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_sweets.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "food_sweets.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "hint_brushing.dialog": {
    "reviewed": false,
    "by": null,
@@ -958,6 +1413,11 @@
    "by": null,
    "date": null
   },
+  "qa_offer_sugar.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "qa_offer_talk.dialog": {
    "reviewed": false,
    "by": null,
@@ -1089,6 +1549,126 @@
    "date": null
   },
   "subject.voc": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_answer.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_ask.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_close.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_close_1.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_compare.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_compare_answer.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_compare_same.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_compare_title.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_count.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_cubes.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_cubes_one.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_game.intent": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_grams.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_intro.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_it_was.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_lets_see.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_next.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_next_compare.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_no_data.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_none.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_numbers_from.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_spot_on.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_title.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "sugar_your_guess.dialog": {
    "reviewed": false,
    "by": null,
    "date": null

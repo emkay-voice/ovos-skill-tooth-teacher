@@ -24,10 +24,17 @@ classifiers = [
 dependencies = [
     "ovos-teacher-core[skill]>=0.1.0a41",
     "ovos-workshop>=0.0.15,<10.0.0",
+    # the food tables for "How much sugar?" – data with their own licences, never in this code
+    "ovos-teacher-data-food-se",
+    "ovos-teacher-data-food-no",
+    "ovos-teacher-data-food-gb",
+    "ovos-teacher-data-food-fr",
 ]
 
 [project.optional-dependencies]
 test = ["pytest"]
+# Frida (Denmark): goes into the dependencies above once it is on PyPI
+food-dk = ["ovos-teacher-data-food-dk"]
 
 [project.urls]
 Homepage = "https://github.com/emkay-voice/ovos-skill-tooth-teacher"

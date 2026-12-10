@@ -5,6 +5,10 @@
   two minutes down, and a small tooth showing which side of the teeth to
   brush now: the outside (towards the cheek), the inside (towards the tongue)
   or the top you chew with.
+* **How much sugar?** (``kind: "sugar"``) – the food's name, and sugar cubes
+  that drop onto a plate one at a time as they are counted; for "which has
+  more?" two plates side by side. The grams and the food table it is from
+  are written small under them.
 * Anything else is teacher-core's board – the line being said, written.
 
 Drawn as plain SVG with no filters, so it looks the same on every OVOS
@@ -169,8 +173,63 @@ def brush(drawing: dict, current: str = "") -> str:
     return "".join(out)
 
 
+def cube(x, y, size=44):
+    """A sugar cube, a little from above: a white top, two grey sides."""
+    k = size * 0.35
+    return (f'<path d="M{x},{y + k} L{x + k},{y} L{x + size + k},{y} L{x + size},{y + k} Z" fill="#ffffff"/>'
+            f'<path d="M{x + size},{y + k} L{x + size + k},{y} L{x + size + k},{y + size} L{x + size},{y + size + k} Z" '
+            f'fill="#c9ced6"/>'
+            f'<rect x="{x}" y="{y + k}" width="{size}" height="{size}" fill="#eef1f5" stroke="#b8bec8" stroke-width="2"/>')
+
+
+def pile(cx, base, shown, size=44, per_row=5):
+    """``shown`` cubes stacked in rows on a plate whose top is at ``base``."""
+    out = [f'<ellipse cx="{cx}" cy="{base + 18}" rx="{per_row * (size + 6) / 2 + 40}" ry="22" fill="{core.LINE}"/>']
+    for i in range(shown):
+        row, col = divmod(i, per_row)
+        in_row = min(per_row, shown - row * per_row)
+        x = cx - in_row * (size + 6) / 2 + col * (size + 6)
+        y = base - (row + 1) * (size + 2)
+        out.append(cube(x, y, size))
+    return out
+
+
+def sugar(drawing: dict, current: str = "", title: str = "") -> str:
+    """The sugar cubes: one plate, or two side by side for "which has more?"."""
+    out = _frame()
+    two = drawing.get("other_food") is not None
+    if title and two:
+        out.append(f'<text x="{W / 2}" y="70" {FONT} font-size="36" font-weight="bold" fill="{core.TEXT}" '
+                   f'text-anchor="middle">{escape(title)}</text>')
+    plates = [(drawing.get("food", ""), drawing.get("shown", 0), drawing.get("grams_text", ""),
+               drawing.get("cubes", 0))]
+    if two:
+        plates.append((drawing["other_food"], drawing.get("other_shown", 0), drawing.get("other_grams_text", ""),
+                       drawing.get("other_cubes", 0)))
+    centres = [W / 2] if not two else [W / 4 + 20, 3 * W / 4 - 20]
+    for cx, (name, shown, grams, cubes) in zip(centres, plates):
+        size = 64 if not two else 46
+        out.append(f'<text x="{cx}" y="{120 if two else 90}" {FONT} font-size="{30 if two else 44}" '
+                   f'font-weight="bold" fill="{core.TEXT}" text-anchor="middle">{escape(name)}</text>')
+        out += pile(cx, 400, shown, size)
+        if shown and shown == cubes:
+            out.append(f'<text x="{cx}" y="458" {FONT} font-size="28" fill="{SPARKLE}" font-weight="bold" '
+                       f'text-anchor="middle">{escape(grams)}</text>')
+    if drawing.get("guess_text"):
+        out.append(f'<text x="{W - 60}" y="80" {FONT} font-size="24" fill="{core.DIM}" '
+                   f'text-anchor="end">{escape(drawing["guess_text"])}</text>')
+    if drawing.get("source_label"):
+        out.append(f'<text x="{W / 2}" y="{H - 96}" {FONT} font-size="20" fill="{core.DIM}" '
+                   f'text-anchor="middle">{escape(drawing["source_label"])}</text>')
+    out += _current(current)
+    out.append("</svg>")
+    return "".join(out)
+
+
 def svg(board: dict) -> str:
     drawing = board.get("drawing") or {}
     if drawing.get("kind") == "brush":
         return brush(drawing, board.get("current") or "")
+    if drawing.get("kind") == "sugar":
+        return sugar(drawing, board.get("current") or "", board.get("title") or "")
     return core.svg(board)

@@ -265,3 +265,66 @@ def test_the_child_never_hears_the_warning():
                 with open(join(LOCALE, lang, name), encoding="utf-8") as f:
                     text = f.read().lower()
                 assert "gennemset" not in text and "reviewed" not in text, (lang, name)
+
+
+# ---- how much sugar? --------------------------------------------------------------------
+
+from ovos_skill_tooth_teacher import sugar  # noqa: E402
+
+
+def test_sugar_comes_from_a_data_package_with_its_licence():
+    a = sugar.amount("fizzy_drink", "gb", "en-US")
+    assert a and a.table.get("license") and a.table.get("credit")
+    assert a.cubes == int(a.sugar / sugar.CUBE + 0.5)
+    assert sugar.amount("not_a_food", "gb", "en-US") is None
+    # no numbers in the code: every amount is a table's per-100 g times our portion
+    src = open(sugar.__file__, encoding="utf-8").read()
+    assert "per_100g" in src and "sugar\": " not in src
+
+
+def test_the_country_table_first_then_the_languages():
+    names = [t["id"] for t in sugar.tables("gb", "da-DK")]
+    assert names[0] == "food-gb"
+    assert [t["id"] for t in sugar.tables(None, "sv-SE")][0] == "food-se"
+
+
+def test_every_portion_has_its_words():
+    for lang in HAND:
+        for food in sugar.PORTIONS:
+            for ext in ("dialog", "voc"):
+                assert os.path.isfile(join(LOCALE, lang, f"food_{food}.{ext}")), (lang, food, ext)
+
+
+def test_the_sugar_game_counts_the_cubes(skill, monkeypatch):
+    monkeypatch.setattr(ToothTeacherSkill, "lang", property(lambda self: "en-US"))
+    game = sugar.SugarGame(skill._teacher(), "gb", "en-US", first="fizzy_drink", seed=3)
+    turn = game.start()
+    said = list(turn.lines)
+    for answer in ("7", "4", "3", "the first one"):
+        if turn.done:
+            break
+        turn = game.respond(answer)
+        said += turn.lines
+    while not turn.done:
+        turn = game.respond("I don't know")
+        said += turn.lines
+    text = " ".join(x if isinstance(x, str) else x[0] for x in said)
+    a = sugar.amount("fizzy_drink", "gb", "en-US")
+    assert f"{a.cubes} sugar cube" in text
+    assert "The numbers are from" in text
+    boards = [b for b in game._boards]  # all emitted
+    assert game.done
+
+
+def test_sugar_question_in_common_query(skill, monkeypatch):
+    monkeypatch.setattr(ToothTeacherSkill, "lang", property(lambda self: "en-US"))
+    monkeypatch.setattr(skill, "country", lambda: "gb")
+    got = skill.answer_question("how much sugar is in a can of cola")
+    assert got and got["then"] == "sugar" and "sugar cubes" in got["answer"] and got["answer"][0].isupper()
+
+
+def test_the_cubes_are_drawn():
+    d = {"kind": "sugar", "food": "a can of cola", "cubes": 8, "shown": 8, "grams_text": "32 g sugar",
+         "source_label": "Source: CoFID"}
+    svg = mouth.svg({"drawing": d, "current": "8"})
+    assert svg.count("#eef1f5") == 8 and "32 g sugar" in svg
