@@ -328,3 +328,10 @@ def test_the_cubes_are_drawn():
          "source_label": "Source: CoFID"}
     svg = mouth.svg({"drawing": d, "current": "8"})
     assert svg.count("#eef1f5") == 8 and "32 g sugar" in svg
+
+
+def test_it_offers_day_plan_its_help(skill):
+    got = []
+    skill.bus.on("ovos.day_plan.helper.register", lambda m: got.append(m.data))
+    skill.bus.emit(Message("ovos.day_plan.helpers.ping"))
+    assert got and got[-1]["picture"] == "toothbrush" and got[-1]["ended"] == "ovos.tooth_teacher.brush.ended"

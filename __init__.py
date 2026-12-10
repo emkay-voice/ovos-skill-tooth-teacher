@@ -130,6 +130,9 @@ class ToothTeacherSkill(TeacherSkill):
         self.add_event("ovos.tooth_teacher.brush.start", self.handle_brush_bus)
         self.add_event("ovos.tooth_teacher.brush.stop", lambda _: self.stop())
         self.add_event("ovos.tooth_teacher.brush.status", self.handle_brush_status)
+        # Day Plan's "brush teeth" step: tell it we can help, and again when it asks
+        self.add_event("ovos.day_plan.helpers.ping", self.register_with_day_plan)
+        self.register_with_day_plan()
 
     # ---- where the assistant is ---------------------------------------------
     def country(self) -> Optional[str]:
@@ -328,6 +331,14 @@ class ToothTeacherSkill(TeacherSkill):
         """Another skill starts the buddy – Day Plan, for a "brush teeth" step.
         ``data.source`` comes back in the ended message."""
         self.start_brushing((message.data or {}).get("source") or "bus")
+
+    def register_with_day_plan(self, message=None):
+        """Day Plan starts the buddy for a step with a toothbrush picture
+        ("brush teeth" in any language), and goes on when it has ended."""
+        self.bus.emit(Message("ovos.day_plan.helper.register",
+                              {"id": self.skill_id, "picture": "toothbrush",
+                               "start": "ovos.tooth_teacher.brush.start",
+                               "stop": "ovos.tooth_teacher.brush.stop", "ended": ENDED}))
 
     def handle_brush_status(self, message):
         self.bus.emit(message.response({"brushing": self._brushing is not None}))
