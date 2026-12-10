@@ -1,0 +1,61 @@
+{
+ "controlpanel": 1,
+ "id": "tooth-teacher",
+ "title": "tooth.title",
+ "group": "learning",
+ "groups": [
+  {
+   "id": "learning",
+   "title": {
+    "key": "nav.group.learning",
+    "label": "Learning"
+   },
+   "order": 8,
+   "level": "everyday"
+  }
+ ],
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.tooth.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "tooth.intro"
+  },
+  {
+   "type": "text",
+   "text": "tooth.not_reviewed"
+  },
+  {
+   "type": "text",
+   "text": "tooth.help"
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "music",
+     "label": "tooth.music",
+     "type": "select",
+     "default": "auto",
+     "hint": "tooth.music.hint",
+     "options": [
+      {
+       "value": "auto",
+       "label": "tooth.music.auto"
+      },
+      {
+       "value": "off",
+       "label": "tooth.music.off"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "teacher-core"
+  }
+ ]
+}
