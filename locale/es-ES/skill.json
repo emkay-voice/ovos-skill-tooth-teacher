@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Profesor de dientes",
+ "description": "Aún sin revisar. El compañero de cepillado: dos minutos de cepillado con música, una cuenta atrás y una boca que muestra dónde cepillar – y un profesor sobre los dientes, las bacterias y el azúcar. Los textos todavía no los ha revisado un dentista.",
+ "examples": [
+  "Vamos a lavarnos los dientes.",
+  "Empieza el compañero de cepillado.",
+  "Enséñame sobre los dientes.",
+  "¿Cuánto tiempo hay que cepillarse los dientes?",
+  "¿Cuánto azúcar tiene una cola?",
+  "¿Qué es el flúor?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

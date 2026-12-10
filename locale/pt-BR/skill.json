@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor dos dentes",
+ "description": "Ainda não revisado. O amigo da escovação: dois minutos de escovação com música, uma contagem regressiva e uma boca que mostra onde escovar – e um professor sobre dentes, bactérias e açúcar. Os textos ainda não foram revisados por um dentista.",
+ "examples": [
+  "Vamos escovar os dentes.",
+  "Começa o amigo da escovação.",
+  "Me ensina sobre os dentes.",
+  "Por quanto tempo a gente escova os dentes?",
+  "Quanto açúcar tem um refrigerante?",
+  "O que é flúor?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

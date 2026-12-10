@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de les dents",
+ "description": "Encara sense revisar. El company del raspallat: dos minuts de raspallat amb música, un compte enrere i una boca que mostra on raspallar – i un professor sobre les dents, els bacteris i el sucre. Els textos encara no els ha revisat cap dentista.",
+ "examples": [
+  "Anem a rentar-nos les dents.",
+  "Engega el company del raspallat.",
+  "Ensenya'm sobre les dents.",
+  "Quant de temps cal raspallar-se les dents?",
+  "Quant de sucre té una cola?",
+  "Què és el fluor?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

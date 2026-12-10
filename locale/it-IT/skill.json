@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Maestro dei denti",
+ "description": "Non ancora revisionato. L'amico dello spazzolino: due minuti di spazzolatura con la musica, un conto alla rovescia e una bocca che mostra dove spazzolare – e un maestro su denti, batteri e zucchero. I testi non sono ancora stati revisionati da un dentista.",
+ "examples": [
+  "Laviamoci i denti.",
+  "Avvia l'amico dello spazzolino.",
+  "Insegnami qualcosa sui denti.",
+  "Quanto tempo bisogna lavarsi i denti?",
+  "Quanto zucchero c'è in una cola?",
+  "Che cos'è il fluoro?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

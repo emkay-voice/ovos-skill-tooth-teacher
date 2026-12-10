@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Tandenleraar",
+ "description": "Nog niet nagekeken. De poetsmaatje: twee minuten tandenpoetsen met muziek, aftellen en een mond die laat zien waar je moet poetsen – en een leraar over tanden, bacteriën en suiker. De teksten zijn nog niet nagekeken door een tandarts.",
+ "examples": [
+  "Laten we tandenpoetsen.",
+  "Start het poetsmaatje.",
+  "Leer me over tanden.",
+  "Hoe lang moet je tandenpoetsen?",
+  "Hoeveel suiker zit er in een cola?",
+  "Wat is fluoride?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

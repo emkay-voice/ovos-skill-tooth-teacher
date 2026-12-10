@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Tandläraren",
+ "description": "Inte granskad ännu. Borstkompisen: två minuters tandborstning med musik, nedräkning och en mun som visar var du ska borsta – och en lärare om tänder, bakterier och socker. Texterna är inte granskade av en tandläkare ännu.",
+ "examples": [
+  "Nu borstar vi tänderna.",
+  "Starta borstkompisen.",
+  "Lär mig om tänder.",
+  "Hur länge ska man borsta tänderna?",
+  "Hur mycket socker är det i en cola?",
+  "Vad är fluor?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

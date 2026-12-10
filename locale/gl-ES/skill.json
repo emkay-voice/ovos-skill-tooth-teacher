@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mestre dos dentes",
+ "description": "Aínda sen revisar. O compañeiro do cepillado: dous minutos de cepillado con música, unha conta atrás e unha boca que amosa onde cepillar – e un mestre sobre os dentes, as bacterias e o azucre. Os textos aínda non os revisou ningún dentista.",
+ "examples": [
+  "Imos lavar os dentes.",
+  "Arrinca o compañeiro do cepillado.",
+  "Apréndeme sobre os dentes.",
+  "Canto tempo hai que lavar os dentes?",
+  "Canto azucre ten unha cola?",
+  "Que é o flúor?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

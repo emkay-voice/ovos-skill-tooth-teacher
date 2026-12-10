@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professeur des dents",
+ "description": "Pas encore relu. Le copain du brossage : deux minutes de brossage avec de la musique, un compte à rebours et une bouche qui montre où brosser – et un professeur sur les dents, les bactéries et le sucre. Les textes n’ont pas encore été relus par un dentiste.",
+ "examples": [
+  "On se brosse les dents.",
+  "Lance le copain du brossage.",
+  "Apprends-moi les dents.",
+  "Combien de temps faut-il se brosser les dents ?",
+  "Combien de sucre dans un cola ?",
+  "C’est quoi le fluor ?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

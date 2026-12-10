@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Hortzen irakaslea",
+ "description": "Oraindik berrikusi gabe. Garbiketa-laguna: bi minutuko hortz-garbiketa musikarekin, atzerako kontaketarekin eta non garbitu erakusten duen aho batekin – eta irakasle bat hortzei, bakterioei eta azukreari buruz. Testuak ez ditu oraindik dentista batek berrikusi.",
+ "examples": [
+  "Garbi ditzagun hortzak.",
+  "Hasi garbiketa-laguna.",
+  "Irakatsi hortzei buruz.",
+  "Zenbat denbora garbitu behar dira hortzak?",
+  "Zenbat azukre du kola batek?",
+  "Zer da fluorra?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

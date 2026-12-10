@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Zahn-Lehrer",
+ "description": "Noch nicht geprüft. Der Putzkumpel: zwei Minuten Zähneputzen mit Musik, einem Countdown und einem Mund, der zeigt, wo geputzt wird – und ein Lehrer über Zähne, Bakterien und Zucker. Die Texte sind noch nicht von einer Zahnärztin oder einem Zahnarzt geprüft.",
+ "examples": [
+  "Lass uns Zähne putzen.",
+  "Starte den Putzkumpel.",
+  "Bring mir etwas über Zähne bei.",
+  "Wie lange soll man Zähne putzen?",
+  "Wie viel Zucker ist in einer Cola?",
+  "Was ist Fluorid?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}

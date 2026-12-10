@@ -1,0 +1,27 @@
+{
+ "skill_id": "ovos-skill-tooth-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-tooth-teacher",
+ "package_name": "ovos-skill-tooth-teacher",
+ "pip_spec": "ovos-skill-tooth-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Tannlæreren",
+ "description": "Ikke gjennomgått ennå. Pussekompisen: to minutters tannpuss med musikk, nedtelling og en munn som viser hvor du skal pusse – og en lærer om tenner, bakterier og sukker. Tekstene er ikke gjennomgått av en tannlege ennå.",
+ "examples": [
+  "La oss pusse tennene.",
+  "Start pussekompisen.",
+  "Lær meg om tenner.",
+  "Hvor lenge skal man pusse tennene?",
+  "Hvor mye sukker er det i en cola?",
+  "Hva er fluor?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "teacher",
+  "teeth",
+  "toothbrushing",
+  "family"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tooth-teacher/main/icon.png"
+}
