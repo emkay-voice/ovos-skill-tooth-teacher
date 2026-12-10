@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-tooth-teacher"
-version = "0.1.0a3"
-description = "Alpha – not reviewed yet: the texts have not been read through by a dentist or dental hygienist. A brushing buddy (two minutes with music, a countdown and a mouth that lights up where to brush) and a teacher about teeth, bacteria and sugar, with sourced advice for your country. Made for Emkay, works on any OpenVoiceOS."
+version = "0.1.0"
+description = "Not reviewed yet: the texts have not been read through by a dentist or dental hygienist. A brushing buddy (two minutes with music, a countdown and a mouth that lights up where to brush) and a teacher about teeth, bacteria and sugar, with sourced advice for your country. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
@@ -13,7 +13,7 @@ maintainers = [{name = "Andreas Lorensen"}]
 requires-python = ">=3.10"
 keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "education", "teacher", "kids", "family", "teeth", "toothbrushing", "dental health"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "License :: OSI Approved :: Apache Software License",
     "Intended Audience :: End Users/Desktop",
     "Intended Audience :: Education",

@@ -3,8 +3,8 @@
 
 > ⚠ **Not reviewed yet** – none of the texts have been read through by a
 > dentist or dental hygienist, and twelve of the fourteen languages are
-> machine translated. It is out as an alpha, marked as not reviewed here, in
-> the control panel and in the Emkay store: read
+> machine translated. It is released all the same, marked as not reviewed
+> here, in the control panel and in the Emkay store: read
 > [the guide](https://github.com/emkay-voice/ovos-skill-tooth-teacher/blob/main/docs/guide/README.md)
 > first, and try it together. The person brushing never hears this warning –
 > it is for the grown-ups. See [Review](#review) and [Languages](#languages).
@@ -166,10 +166,11 @@ without a device.
 
 Every text is in [review.json](https://github.com/emkay-voice/ovos-skill-tooth-teacher/blob/main/review.json),
 marked as not reviewed. A text counts as reviewed when it has a reviewer – a
-dentist or dental hygienist – and a date. Until every text in every language
-is, only alphas go out (v0.1.0a1, …): the workflow's `reviewed` job refuses
-anything else, and the README, the control panel and the Emkay store say it
-isn't reviewed. I'd like to ask a municipal dental service (kommunal
+dentist or dental hygienist – and a date. None are yet. The teacher is released
+all the same, like the other teachers: the workflow's `reviewed` job counts the
+texts not reviewed yet and writes it in the release, and the README, the guide,
+the PyPI description, the control panel and the Emkay store say it isn't
+reviewed by a dentist or dental hygienist. I'd like to ask a municipal dental service (kommunal
 tandpleje) or the dental schools to read them through.
 
 ## Languages

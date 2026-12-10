@@ -4,8 +4,8 @@
 > read through by a dentist or dental hygienist yet, and twelve of the
 > fourteen languages are machine translated. The person brushing never hears
 > this – the warning is for you, here, in the control panel and in the Emkay
-> store. Until the texts are reviewed, the teacher is an alpha: try it
-> together, and read this guide first.
+> store. Until the texts are reviewed, try it together, and read this
+> guide first.
 
 The tooth teacher is one of Emkay's teachers. It works on Emkay and on any
 OpenVoiceOS assistant with or without a screen, and it does two things.

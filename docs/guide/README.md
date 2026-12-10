@@ -1,6 +1,6 @@
 # Emkay's tooth teacher – a guide for parents
 
-> ⚠ **Not reviewed yet** – none of the texts in the teacher, and so in this guide, have been read through by a dentist or dental hygienist yet, and twelve of the fourteen languages are machine translated. Until they have been, the teacher is an alpha: try it together. See chapter 8.
+> ⚠ **Not reviewed yet** – none of the texts in the teacher, and so in this guide, have been read through by a dentist or dental hygienist yet, and twelve of the fourteen languages are machine translated. Until they have been, try it together. See chapter 8.
 
 **[Download the whole guide as a PDF](emkay-tooth-teacher-guide.pdf)** – or read it here:
 

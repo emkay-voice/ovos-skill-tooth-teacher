@@ -1,5 +1,5 @@
 {
- "_about": "Every text the tooth teacher says or shows, and whether a dentist or dental hygienist has read it through. A text is reviewed when it has reviewed: true, a reviewer ('by') and a date. Languages other than da-DK and en-US are machine translated ('note'). Releases other than alphas are blocked, and the store shows 'Not reviewed yet', until every text in every language is reviewed (the workflow's 'reviewed' job, tests/test_tooth.py).",
+ "_about": "Every text the tooth teacher says or shows, and whether a dentist or dental hygienist has read it through. A text is reviewed when it has reviewed: true, a reviewer ('by') and a date. Languages other than da-DK and en-US are machine translated ('note'). Until every text in every language is reviewed, the README, the guide, the control panel and the store say 'Not reviewed yet', and the workflow's 'reviewed' job says how many are left in each release.",
  "ca-ES": {
   "ask_adult_teeth.voc": {
    "reviewed": false,

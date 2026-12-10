@@ -3,8 +3,8 @@ language, and whether a dentist or dental hygienist has read it through.
 
 A text counts as reviewed only when it has ``reviewed: true``, who read it
 (``by``: name and "dentist" or "dental hygienist") and the date. The
-workflow's ``reviewed`` job blocks every release that isn't an alpha until
-all of them are, and the tests check that the file lists every text.
+workflow's ``reviewed`` job counts the texts not reviewed yet in every
+release, and the tests check that the file lists every text.
 
 Run from the repository root after adding or removing texts:
 
@@ -27,9 +27,9 @@ MACHINE = "machine translated from English – not reviewed by a native speaker 
 
 ABOUT = ("Every text the tooth teacher says or shows, and whether a dentist or dental hygienist has "
          "read it through. A text is reviewed when it has reviewed: true, a reviewer ('by') and a date. "
-         "Languages other than da-DK and en-US are machine translated ('note'). Releases other than alphas "
-         "are blocked, and the store shows 'Not reviewed yet', until every text in every language is "
-         "reviewed (the workflow's 'reviewed' job, tests/test_tooth.py).")
+         "Languages other than da-DK and en-US are machine translated ('note'). Until every text in every "
+         "language is reviewed, the README, the guide, the control panel and the store say 'Not reviewed "
+         "yet', and the workflow's 'reviewed' job says how many are left in each release.")
 
 
 def build(old: dict) -> dict:

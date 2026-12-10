@@ -20,8 +20,7 @@ knocked out.
 
 Every text is in `review.json`, marked as not reviewed. A text counts as
 reviewed when it has a reviewer – a dentist or dental hygienist – and a
-date. Until every text in every language is, only alphas go out (v0.1.0a1,
-…): the release workflow refuses anything else, and the README, this guide,
+date. None are yet. The teacher is released all the same, and the README, this guide,
 the PyPI description, the control panel in all fourteen languages and the
 Emkay store all say it isn't reviewed. The person brushing never hears the
 warning.
