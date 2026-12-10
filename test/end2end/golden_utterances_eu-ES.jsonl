@@ -1,0 +1,20 @@
+{"utterance": "garbi ditzagun hortzak", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "hortzak garbitu behar ditut", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "hortzak garbitzeko ordua", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "zenbat aldiz garbitu ditut hortzak", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "zenbat aldiz garbitu ditut hortzak aste honetan", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "nola doa hortz-garbiketa", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "erakutsi hortzen irakaslearen adibide guztiak", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "hasi hortzen irakaslearen demoa", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "erakutsi hortzen irakaslearen demoa", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "irakatsi hortzei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "hitz egin hortzei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "hitz egin dezagun hortzei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "zer ikasi dut hortzei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "zertaz hitz egin dugu hortzen irakaslearekin", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "jolas dezagun zenbat azukre", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "jolastu zenbat azukre", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "hasi zenbat azukre", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "hortzetako mina daukat", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "hortz batek min ematen dit", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "hortzek min ematen didate", "lang": "eu-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}

@@ -1,0 +1,20 @@
+{"utterance": "anem a rentar-nos les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "m'he de rentar les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "hora de rentar-se les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "quantes vegades m'he raspallat les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "quantes vegades m'he raspallat les dents aquesta setmana", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "com va el raspallat", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "ensenya'm tots els exemples del professor de les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "engega una demo del professor de les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "mostra la demo del professor de les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "ensenya'm sobre les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parla'm de les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parlem de les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "què he après sobre les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "de què hem parlat al professor de les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "juguem a quant de sucre", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "juga quant de sucre", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "engega quant de sucre", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "tinc mal de queixal", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "em fa mal una dent", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "em fan mal les dents", "lang": "ca-ES", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}

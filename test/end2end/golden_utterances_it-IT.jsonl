@@ -1,0 +1,20 @@
+{"utterance": "laviamoci i denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "devo lavarmi i denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "è ora di lavarsi i denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush.intent", "machine_generated": true}
+{"utterance": "quante volte mi sono lavato i denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "quante volte mi sono lavato i denti questa settimana", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "come va con lo spazzolino", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "brush_week.intent", "machine_generated": true}
+{"utterance": "mostrami tutti gli esempi del maestro dei denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "avvia una demo del maestro dei denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "mostra la demo del maestro dei denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "insegnami qualcosa sui denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parlami dei denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "parliamo dei denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "cosa ho imparato sui denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "di cosa abbiamo parlato con il maestro dei denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "giochiamo a quanto zucchero", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "gioca quanto zucchero", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "avvia quanto zucchero", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "sugar_game.intent", "machine_generated": true}
+{"utterance": "ho mal di denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "mi fa male un dente", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
+{"utterance": "mi fanno male i denti", "lang": "it-IT", "skill_id": "ovos-skill-tooth-teacher.emkay-voice", "intent_label": "toothache.intent", "machine_generated": true}
