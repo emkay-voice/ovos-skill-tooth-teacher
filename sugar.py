@@ -39,7 +39,7 @@ PORTIONS: Dict[str, tuple] = {
     "ice_cream": (100, "two_scoops"),
     "ketchup": (15, "spoon"),
     "sweets": (50, "small_bag"),
-    "chocolate": (50, "bar"),
+    "milk_chocolate": (50, "bar"),
     "raisins": (30, "small_box"),
     "cornflakes": (30, "bowl"),
     "cake": (60, "piece"),
@@ -49,7 +49,7 @@ PORTIONS: Dict[str, tuple] = {
 # is about the sweet drinks and snacks, not about eating less fruit.
 
 #: pairs for "which has more sugar?" – the surprises are the point
-COMPARE = [("fizzy_drink", "apple_juice"), ("orange_juice", "fizzy_drink"), ("raisins", "chocolate"),
+COMPARE = [("fizzy_drink", "apple_juice"), ("orange_juice", "fizzy_drink"), ("raisins", "milk_chocolate"),
            ("chocolate_milk", "squash"), ("fruit_yoghurt", "ice_cream"), ("diet_fizzy_drink", "fizzy_drink"),
            ("cornflakes", "fruit_yoghurt"), ("energy_drink", "orange_juice")]
 
