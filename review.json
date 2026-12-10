@@ -139,6 +139,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -703,6 +715,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -835,6 +859,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -848,6 +884,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -902,6 +950,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -973,6 +1033,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -1015,6 +1087,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -1034,6 +1118,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -1093,6 +1189,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -1141,6 +1249,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -1172,6 +1292,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -1393,6 +1525,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -1406,6 +1550,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -1429,6 +1585,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -1442,6 +1610,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -1466,6 +1646,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -1519,6 +1711,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -1562,6 +1766,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -1870,6 +2086,16 @@
    "by": null,
    "date": null
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -2340,6 +2566,16 @@
    "by": null,
    "date": null
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -2450,6 +2686,16 @@
    "by": null,
    "date": null
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -2461,6 +2707,16 @@
    "date": null
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2506,6 +2762,16 @@
    "date": null
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2565,6 +2831,16 @@
    "by": null,
    "date": null
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -2600,6 +2876,16 @@
    "by": null,
    "date": null
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -2616,6 +2902,16 @@
    "date": null
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2665,6 +2961,16 @@
    "by": null,
    "date": null
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -2705,6 +3011,16 @@
    "by": null,
    "date": null
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -2731,6 +3047,16 @@
    "date": null
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2915,6 +3241,16 @@
    "by": null,
    "date": null
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -2926,6 +3262,16 @@
    "date": null
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2945,6 +3291,16 @@
    "by": null,
    "date": null
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -2956,6 +3312,16 @@
    "date": null
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -2976,6 +3342,16 @@
    "date": null
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -3020,6 +3396,16 @@
    "by": null,
    "date": null
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -3056,6 +3442,16 @@
    "date": null
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -3355,6 +3751,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -3919,6 +4327,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -4051,6 +4471,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -4064,6 +4496,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -4118,6 +4562,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -4189,6 +4645,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -4231,6 +4699,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -4250,6 +4730,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -4309,6 +4801,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -4357,6 +4861,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -4388,6 +4904,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -4609,6 +5137,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -4622,6 +5162,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -4645,6 +5197,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -4658,6 +5222,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -4682,6 +5258,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -4735,6 +5323,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -4778,6 +5378,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -5086,6 +5698,16 @@
    "by": null,
    "date": null
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -5556,6 +6178,16 @@
    "by": null,
    "date": null
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -5666,6 +6298,16 @@
    "by": null,
    "date": null
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -5677,6 +6319,16 @@
    "date": null
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -5722,6 +6374,16 @@
    "date": null
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -5781,6 +6443,16 @@
    "by": null,
    "date": null
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -5816,6 +6488,16 @@
    "by": null,
    "date": null
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -5832,6 +6514,16 @@
    "date": null
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -5881,6 +6573,16 @@
    "by": null,
    "date": null
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -5921,6 +6623,16 @@
    "by": null,
    "date": null
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -5947,6 +6659,16 @@
    "date": null
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -6131,6 +6853,16 @@
    "by": null,
    "date": null
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -6142,6 +6874,16 @@
    "date": null
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -6161,6 +6903,16 @@
    "by": null,
    "date": null
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -6172,6 +6924,16 @@
    "date": null
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -6192,6 +6954,16 @@
    "date": null
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -6236,6 +7008,16 @@
    "by": null,
    "date": null
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -6272,6 +7054,16 @@
    "date": null
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null
@@ -6571,6 +7363,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -7135,6 +7939,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -7267,6 +8083,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -7280,6 +8108,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -7334,6 +8174,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -7405,6 +8257,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -7447,6 +8311,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -7466,6 +8342,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -7525,6 +8413,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -7573,6 +8473,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -7604,6 +8516,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -7825,6 +8749,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -7838,6 +8774,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -7861,6 +8809,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -7874,6 +8834,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -7898,6 +8870,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -7951,6 +8935,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -7994,6 +8990,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -8325,6 +9333,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -8889,6 +9909,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -9021,6 +10053,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -9034,6 +10078,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -9088,6 +10144,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -9159,6 +10227,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -9201,6 +10281,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -9220,6 +10312,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -9279,6 +10383,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -9327,6 +10443,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -9358,6 +10486,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -9579,6 +10719,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -9592,6 +10744,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -9615,6 +10779,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -9628,6 +10804,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -9652,6 +10840,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -9705,6 +10905,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -9748,6 +10960,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -10079,6 +11303,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -10643,6 +11879,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -10775,6 +12023,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -10788,6 +12048,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -10842,6 +12114,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -10913,6 +12197,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -10955,6 +12251,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -10974,6 +12282,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -11033,6 +12353,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -11081,6 +12413,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -11112,6 +12456,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -11333,6 +12689,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -11346,6 +12714,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -11369,6 +12749,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -11382,6 +12774,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -11406,6 +12810,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -11459,6 +12875,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -11502,6 +12930,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -11833,6 +13273,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -12397,6 +13849,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -12529,6 +13993,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -12542,6 +14018,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -12596,6 +14084,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -12667,6 +14167,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -12709,6 +14221,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -12728,6 +14252,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -12787,6 +14323,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -12835,6 +14383,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -12866,6 +14426,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -13087,6 +14659,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -13100,6 +14684,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -13123,6 +14719,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -13136,6 +14744,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -13160,6 +14780,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -13213,6 +14845,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -13256,6 +14900,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -13587,6 +15243,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -14151,6 +15819,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -14283,6 +15963,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -14296,6 +15988,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -14350,6 +16054,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -14421,6 +16137,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -14463,6 +16191,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -14482,6 +16222,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -14541,6 +16293,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -14589,6 +16353,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -14620,6 +16396,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -14841,6 +16629,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -14854,6 +16654,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -14877,6 +16689,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -14890,6 +16714,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -14914,6 +16750,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -14967,6 +16815,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -15010,6 +16870,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -15341,6 +17213,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -15905,6 +17789,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -16037,6 +17933,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -16050,6 +17958,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -16104,6 +18024,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -16175,6 +18107,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -16217,6 +18161,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -16236,6 +18192,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -16295,6 +18263,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -16343,6 +18323,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -16374,6 +18366,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -16595,6 +18599,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -16608,6 +18624,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -16631,6 +18659,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -16644,6 +18684,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -16668,6 +18720,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -16721,6 +18785,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -16764,6 +18840,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -17095,6 +19183,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -17659,6 +19759,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -17791,6 +19903,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -17804,6 +19928,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -17858,6 +19994,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -17929,6 +20077,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -17971,6 +20131,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -17990,6 +20162,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -18049,6 +20233,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -18097,6 +20293,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -18128,6 +20336,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -18349,6 +20569,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -18362,6 +20594,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -18385,6 +20629,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -18398,6 +20654,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -18422,6 +20690,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -18475,6 +20755,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -18518,6 +20810,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -18849,6 +21153,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -19413,6 +21729,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -19545,6 +21873,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -19558,6 +21898,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -19612,6 +21964,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -19683,6 +22047,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -19725,6 +22101,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -19744,6 +22132,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -19803,6 +22203,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -19851,6 +22263,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -19882,6 +22306,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -20103,6 +22539,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -20116,6 +22564,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -20139,6 +22599,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -20152,6 +22624,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -20176,6 +22660,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -20229,6 +22725,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -20272,6 +22780,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -20603,6 +23123,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -21167,6 +23699,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -21299,6 +23843,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -21312,6 +23868,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -21366,6 +23934,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -21437,6 +24017,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -21479,6 +24071,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -21498,6 +24102,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -21557,6 +24173,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -21605,6 +24233,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -21636,6 +24276,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -21857,6 +24509,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -21870,6 +24534,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -21893,6 +24569,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -21906,6 +24594,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -21930,6 +24630,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -21983,6 +24695,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -22026,6 +24750,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -22357,6 +25093,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "brush_spit_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "brush_spit_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "brush_stopped.dialog": {
    "reviewed": false,
    "by": null,
@@ -22921,6 +25669,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "q_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "q_free_dental_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "q_gums_heal.dialog": {
    "reviewed": false,
    "by": null,
@@ -23053,6 +25813,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "qa_fluoride_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_fluoride_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "qa_how_long.dialog": {
    "reviewed": false,
    "by": null,
@@ -23066,6 +25838,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_how_long_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_how_long_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -23120,6 +25904,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "qa_toothpaste_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "qa_toothpaste_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -23191,6 +25987,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_brush_alone_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_brush_alone_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_brush_right_after.dialog": {
    "reviewed": false,
    "by": null,
@@ -23233,6 +26041,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_floss_between_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_floss_between_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_fluoride_protects.dialog": {
    "reviewed": false,
    "by": null,
@@ -23252,6 +26072,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_free_dental_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_free_dental_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -23311,6 +26143,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_more_paste_better_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_more_paste_better_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_nerve_inside.dialog": {
    "reviewed": false,
    "by": null,
@@ -23359,6 +26203,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "step_why_rinse_after_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_rinse_after_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "step_why_see_bacteria.dialog": {
    "reviewed": false,
    "by": null,
@@ -23390,6 +26246,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "step_why_two_minutes_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "step_why_two_minutes_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -23611,6 +26479,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_1_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_1_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_2.dialog": {
    "reviewed": false,
    "by": null,
@@ -23624,6 +26504,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -23647,6 +26539,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_brushing_3_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_3_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_brushing_4.dialog": {
    "reviewed": false,
    "by": null,
@@ -23660,6 +26564,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_brushing_4_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_brushing_4_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -23684,6 +26600,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_dentist_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_dentist_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,
@@ -23737,6 +26665,18 @@
    "date": null,
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
+  "talk_fluoride_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_fluoride_2_se.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
   "talk_fluoride_3.dialog": {
    "reviewed": false,
    "by": null,
@@ -23780,6 +26720,18 @@
    "note": "machine translated from English – not reviewed by a native speaker either"
   },
   "talk_gums_2_gb.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_no.dialog": {
+   "reviewed": false,
+   "by": null,
+   "date": null,
+   "note": "machine translated from English – not reviewed by a native speaker either"
+  },
+  "talk_gums_2_se.dialog": {
    "reviewed": false,
    "by": null,
    "date": null,

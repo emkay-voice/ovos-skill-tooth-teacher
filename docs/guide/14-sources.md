@@ -32,3 +32,13 @@ Every piece of advice the teacher gives names its source and the day it was chec
 | Oral Health Foundation | [Dental erosion](https://www.dentalhealth.org/dental-erosion) | 2026-12-10 |
 | Guy's and St Thomas' NHS | [Wisdom teeth](https://guysandstthomas.nhs.uk/health-information/wisdom-teeth) | 2026-12-10 |
 | Lex | [Tandregulering (Den Store Danske)](https://lex.dk/tandregulering) | 2026-12-10 |
+| 1177 | [Borsta tänder på barn](https://www.1177.se/barn--gravid/att-ta-hand-om-barn/praktiska-rad-i-vardagen/borsta-tander-pa-barn/) | 2026-12-10 |
+| 1177 | [Att behandla tänderna med fluorid](https://www.1177.se/Jonkopings-lan/behandling--hjalpmedel/tandvard/fluoridbehandling/) | 2026-12-10 |
+| 1177 | [Så håller du tänderna rena](https://www.1177.se/Halland/liv--halsa/tandhalsa/sa-haller-du-tanderna-rena/) | 2026-12-10 |
+| 1177 | [Tandvård när du är över 19 år – statligt tandvårdsstöd](https://www.1177.se/Stockholm/Regler-och-rattigheter/Tandvard-nar-man-ar-over-20-ar---statligt-tandvardsstod/) | 2026-12-10 |
+| helsenorge.no | [Tannstell hos barn](https://www.helsenorge.no/tannhelse/tannstell-hos-barn/) | 2026-12-10 |
+| Helsedirektoratet | [Barn og unge bør pusse tennene med fluortannkrem to ganger daglig](https://www.helsedirektoratet.no/retningslinjer/tannhelsetjenester-til-barn-og-unge-020-ar/helsefremmende-og-forebyggende-tannhelsetjenester-til-alle-barn-og-unge/barn-og-unge-bor-pusse-tennene-med-fluortannkrem-to-ganger-daglig) | 2026-12-10 |
+| Helsedirektoratet | [Barn og unge kan bruke tanntråd daglig](https://www.helsedirektoratet.no/retningslinjer/tannhelsetjenester-til-barn-og-unge-020-ar/helsefremmende-og-forebyggende-tannhelsetjenester-til-alle-barn-og-unge/barn-og-unge-kan-bruke-tanntrad-daglig-for-a-forebygge-eller-behandle-oral-sykdom) | 2026-12-10 |
+| NHI.no | [Tannhelse hos barn](https://nhi.no/sykdommer/barn/ore-nese-hals/tannhelse-hos-barn) | 2026-12-10 |
+| Oslo kommune | [Hvem får gratis tannbehandling](https://www.oslo.kommune.no/helse-og-omsorg/helsehjelp/tannhelse-og-tannlege/hvem-far-gratis-tannbehandling/) | 2026-12-10 |
+| Helsedirektoratet | [Tannbehandling til unge voksne mellom 19 og 28 år](https://www.helsedirektoratet.no/lov-og-forskrift/tannhelsetjenesteloven/tannbehandling-til-unge-voksne-mellom-19-og-28-ar) | 2026-12-10 |

@@ -34,7 +34,7 @@ ROOT = dirname(dirname(os.path.abspath(__file__)))
 GUIDE = join(ROOT, "docs", "guide")
 PICS = join(GUIDE, "screens")
 LANG = "en-US"
-COUNTRIES = {"dk": "Denmark", "gb": "the United Kingdom", None: "anywhere else"}
+COUNTRIES = {"dk": "Denmark", "gb": "the United Kingdom", "se": "Sweden", "no": "Norway", None: "anywhere else"}
 TABLES = {"dk": "Denmark", "gb": "the United Kingdom", "se": "Sweden", "no": "Norway", "fr": "France"}
 
 ToothTeacherSkill.lang = property(lambda self: LANG)
@@ -104,8 +104,8 @@ def buddy_page():
             "With the jam band installed, it plays a lively style quietly under the brushing and "
             "\"Three, two, one – brush!\" comes as its intro ends; without it, the buddy counts on its own.", "",
             "At the end:", "", f"> {all_lines('brush_done')[0]} {line('brush_spit_dk')}", "",
-            f"The advice to spit but not rinse is shown with its source: {cite('brush_spit_dk')} (Denmark); "
-            f"{cite('brush_spit_gb')} (the UK).", "",
+            "The advice to spit but not rinse is shown with its source: "
+            + "; ".join(f"{cite('brush_spit_' + c)} ({COUNTRIES[c]})" for c in advice.COUNTRIES) + ".", "",
             f"> {line('brush_week', {'count': 5})}", "",
             "That is all that is kept: that a morning or an evening was brushed, for whoever is learning "
             "(or the house), for 14 days.", "", "## The screens", ""]
@@ -145,7 +145,7 @@ def numbered(prefix):
 def versions(key):
     """[(country label, text, sources)] – one row when every country says the same."""
     rows = []
-    for c in ("dk", "gb", None):
+    for c in (*advice.COUNTRIES, None):
         k = advice.key_for(key, c, R.has)
         rows.append((COUNTRIES[c], line(k), cite(k)))
     if len({r[1] for r in rows}) == 1 and rows[0][2] == rows[-1][2]:

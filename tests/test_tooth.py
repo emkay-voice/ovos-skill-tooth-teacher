@@ -84,7 +84,8 @@ def test_a_country_gets_its_own_advice_and_others_the_plain():
     has = lambda k: os.path.isfile(join(LOCALE, "da-DK", k + ".dialog"))  # noqa: E731
     assert advice.key_for("talk_brushing_2", "dk", has) == "talk_brushing_2_dk"
     assert advice.key_for("talk_brushing_2", "gb", has) == "talk_brushing_2_gb"
-    assert advice.key_for("talk_brushing_2", "se", has) == "talk_brushing_2"
+    assert advice.key_for("talk_brushing_2", "se", has) == "talk_brushing_2_se"
+    assert advice.key_for("talk_brushing_2", "fr", has) == "talk_brushing_2"
     assert advice.key_for("talk_brushing_2", None, has) == "talk_brushing_2"
     for statement in COUNTRY_STEPS:
         for c in advice.COUNTRIES:
@@ -389,3 +390,15 @@ def test_inside_a_tooth_is_drawn_with_the_layer_lit(skill, monkeypatch):
     svg = mouth.svg(talk.board.snapshot("Inde i hver tand er der nerver."))
     assert "tandnerve" in svg and mouth.GLOW in svg
     assert set(TALK_DRAWINGS) <= {f"talk_inside_tooth_{n}" for n in range(1, 4)}
+
+
+def test_swedish_and_norwegian_advice_is_their_own_sources():
+    src = advice.Sources()
+    own = {"se": {"1177"}, "no": {"helsenorge.no", "Helsedirektoratet", "NHI.no", "Oslo kommune"}}
+    for key, ids in src.texts.items():
+        for c, names in own.items():
+            if key.endswith("_" + c):
+                assert {src.sources[i]["name"] for i in ids} <= names, key
+    has = lambda k: os.path.isfile(join(LOCALE, "da-DK", k + ".dialog"))  # noqa: E731
+    for c in own:
+        assert has(f"q_free_dental_{c}") and has(f"talk_brushing_4_{c}")

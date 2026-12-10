@@ -15,7 +15,7 @@ and evening. A drawing of a mouth lights up where to brush now – top left,
 top right, bottom right, bottom left, and in each the outside, the inside and
 the tops you chew with – while the jam band plays quietly along. Children
 under about ten to twelve can't brush really clean on their own (in the UK:
-about seven), so the buddy is meant for brushing *together*: the child
+about seven, in Norway about ten), so the buddy is meant for brushing *together*: the child
 brushes, and you brush after.
 
 **It teaches why.** Three levels of calm talks, chosen from the learner's
@@ -31,8 +31,8 @@ sweets, and watch them drop onto the screen.
 Three things hold everywhere:
 
 - **Every piece of advice has a source and a date**, and comes from the
-  country the assistant stands in (its location, not its language): Denmark
-  and the UK have their own versions so far. Anywhere else the teacher says
+  country the assistant stands in (its location, not its language): Denmark,
+  the UK, Sweden and Norway have their own versions so far. Anywhere else the teacher says
   only what all the sources agree on, and points to the dentist for the rest.
 - **No diagnosis.** Toothache and injuries get a kind pointer to a grown-up
   and the dentist – never a guess at what it is.

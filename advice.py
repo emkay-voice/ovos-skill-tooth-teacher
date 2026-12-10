@@ -24,7 +24,7 @@ from ovos_teacher_core.safety import country_of
 FILE = join(dirname(__file__), "sources.json")
 
 #: the countries whose advice we have read and written lines for
-COUNTRIES = ("dk", "gb")
+COUNTRIES = ("dk", "gb", "se", "no")
 
 
 def is_ovos_default(location: Optional[dict]) -> bool:

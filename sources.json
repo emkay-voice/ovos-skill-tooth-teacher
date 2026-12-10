@@ -1,5 +1,5 @@
 {
- "_about": "Where every piece of tooth advice the teacher says comes from. 'texts' maps a dialog (the same name in every language) to its sources; 'checked' is the day the source was last read through. A dialog ending in _dk or _gb is the advice of that country, chosen from the location in mycroft.conf; one with no ending is said where the teacher doesn't know the country's advice, and only says what every source agrees on. Texts not listed are the teacher's own words (greetings, 'here comes the next question') and give no advice.",
+ "_about": "Where every piece of tooth advice the teacher says comes from. 'texts' maps a dialog (the same name in every language) to its sources; 'checked' is the day the source was last read through. A dialog ending in _dk, _gb, _se or _no is the advice of that country, chosen from the location in mycroft.conf; one with no ending is said where the teacher doesn't know the country's advice, and only says what every source agrees on. Texts not listed are the teacher's own words (greetings, 'here comes the next question') and give no advice.",
  "sources": {
   "sundhed_teeth": {
    "name": "sundhed.dk",
@@ -167,6 +167,66 @@
    "name": "Lex",
    "title": "Tandregulering (Den Store Danske)",
    "url": "https://lex.dk/tandregulering",
+   "checked": "2026-12-10"
+  },
+  "se_1177_brush": {
+   "name": "1177",
+   "title": "Borsta tänder på barn",
+   "url": "https://www.1177.se/barn--gravid/att-ta-hand-om-barn/praktiska-rad-i-vardagen/borsta-tander-pa-barn/",
+   "checked": "2026-12-10"
+  },
+  "se_1177_fluoride": {
+   "name": "1177",
+   "title": "Att behandla tänderna med fluorid",
+   "url": "https://www.1177.se/Jonkopings-lan/behandling--hjalpmedel/tandvard/fluoridbehandling/",
+   "checked": "2026-12-10"
+  },
+  "se_1177_clean": {
+   "name": "1177",
+   "title": "Så håller du tänderna rena",
+   "url": "https://www.1177.se/Halland/liv--halsa/tandhalsa/sa-haller-du-tanderna-rena/",
+   "checked": "2026-12-10"
+  },
+  "se_1177_free": {
+   "name": "1177",
+   "title": "Tandvård när du är över 19 år – statligt tandvårdsstöd",
+   "url": "https://www.1177.se/Stockholm/Regler-och-rattigheter/Tandvard-nar-man-ar-over-20-ar---statligt-tandvardsstod/",
+   "checked": "2026-12-10"
+  },
+  "no_helsenorge_kids": {
+   "name": "helsenorge.no",
+   "title": "Tannstell hos barn",
+   "url": "https://www.helsenorge.no/tannhelse/tannstell-hos-barn/",
+   "checked": "2026-12-10"
+  },
+  "no_hdir_brush": {
+   "name": "Helsedirektoratet",
+   "title": "Barn og unge bør pusse tennene med fluortannkrem to ganger daglig",
+   "url": "https://www.helsedirektoratet.no/retningslinjer/tannhelsetjenester-til-barn-og-unge-020-ar/helsefremmende-og-forebyggende-tannhelsetjenester-til-alle-barn-og-unge/barn-og-unge-bor-pusse-tennene-med-fluortannkrem-to-ganger-daglig",
+   "checked": "2026-12-10"
+  },
+  "no_hdir_floss": {
+   "name": "Helsedirektoratet",
+   "title": "Barn og unge kan bruke tanntråd daglig",
+   "url": "https://www.helsedirektoratet.no/retningslinjer/tannhelsetjenester-til-barn-og-unge-020-ar/helsefremmende-og-forebyggende-tannhelsetjenester-til-alle-barn-og-unge/barn-og-unge-kan-bruke-tanntrad-daglig-for-a-forebygge-eller-behandle-oral-sykdom",
+   "checked": "2026-12-10"
+  },
+  "no_nhi": {
+   "name": "NHI.no",
+   "title": "Tannhelse hos barn",
+   "url": "https://nhi.no/sykdommer/barn/ore-nese-hals/tannhelse-hos-barn",
+   "checked": "2026-12-10"
+  },
+  "no_oslo_free": {
+   "name": "Oslo kommune",
+   "title": "Hvem får gratis tannbehandling",
+   "url": "https://www.oslo.kommune.no/helse-og-omsorg/helsehjelp/tannhelse-og-tannlege/hvem-far-gratis-tannbehandling/",
+   "checked": "2026-12-10"
+  },
+  "no_hdir_young": {
+   "name": "Helsedirektoratet",
+   "title": "Tannbehandling til unge voksne mellom 19 og 28 år",
+   "url": "https://www.helsedirektoratet.no/lov-og-forskrift/tannhelsetjenesteloven/tannbehandling-til-unge-voksne-mellom-19-og-28-ar",
    "checked": "2026-12-10"
   }
  },
@@ -532,6 +592,120 @@
   ],
   "step_why_braces_only_looks": [
    "lex_braces"
+  ],
+  "brush_spit_se": [
+   "se_1177_brush"
+  ],
+  "qa_fluoride_se": [
+   "se_1177_brush"
+  ],
+  "qa_how_long_se": [
+   "se_1177_brush",
+   "se_1177_clean"
+  ],
+  "qa_toothpaste_se": [
+   "se_1177_brush",
+   "se_1177_clean"
+  ],
+  "step_why_free_dental_se": [
+   "se_1177_free"
+  ],
+  "talk_dentist_2_se": [
+   "se_1177_free"
+  ],
+  "step_why_brush_alone_se": [
+   "se_1177_brush"
+  ],
+  "talk_brushing_4_se": [
+   "se_1177_brush"
+  ],
+  "step_why_floss_between_se": [
+   "se_1177_clean"
+  ],
+  "talk_gums_2_se": [
+   "se_1177_clean"
+  ],
+  "step_why_more_paste_better_se": [
+   "se_1177_brush",
+   "se_1177_clean"
+  ],
+  "talk_fluoride_2_se": [
+   "se_1177_brush",
+   "se_1177_clean"
+  ],
+  "step_why_rinse_after_se": [
+   "se_1177_brush"
+  ],
+  "talk_brushing_3_se": [
+   "se_1177_brush"
+  ],
+  "step_why_two_minutes_se": [
+   "se_1177_clean"
+  ],
+  "talk_brushing_1_se": [
+   "se_1177_brush",
+   "se_1177_clean"
+  ],
+  "talk_brushing_2_se": [
+   "se_1177_brush",
+   "se_1177_clean"
+  ],
+  "brush_spit_no": [
+   "no_nhi"
+  ],
+  "qa_fluoride_no": [
+   "no_hdir_brush"
+  ],
+  "qa_how_long_no": [
+   "no_helsenorge_kids"
+  ],
+  "qa_toothpaste_no": [
+   "no_hdir_brush",
+   "no_helsenorge_kids"
+  ],
+  "step_why_free_dental_no": [
+   "no_oslo_free",
+   "no_hdir_young"
+  ],
+  "talk_dentist_2_no": [
+   "no_oslo_free"
+  ],
+  "step_why_brush_alone_no": [
+   "no_helsenorge_kids",
+   "no_hdir_brush"
+  ],
+  "talk_brushing_4_no": [
+   "no_helsenorge_kids",
+   "no_hdir_brush"
+  ],
+  "step_why_floss_between_no": [
+   "no_hdir_floss"
+  ],
+  "talk_gums_2_no": [
+   "no_hdir_floss"
+  ],
+  "step_why_more_paste_better_no": [
+   "no_hdir_brush",
+   "no_helsenorge_kids"
+  ],
+  "talk_fluoride_2_no": [
+   "no_hdir_brush",
+   "no_helsenorge_kids"
+  ],
+  "step_why_rinse_after_no": [
+   "no_nhi"
+  ],
+  "talk_brushing_3_no": [
+   "no_nhi"
+  ],
+  "step_why_two_minutes_no": [
+   "no_helsenorge_kids"
+  ],
+  "talk_brushing_1_no": [
+   "no_helsenorge_kids"
+  ],
+  "talk_brushing_2_no": [
+   "no_helsenorge_kids"
   ]
  }
 }

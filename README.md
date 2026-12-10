@@ -115,6 +115,9 @@ in `mycroft.conf` (never from the language):
 - **Denmark** – sundhed.dk, Lægehåndbogen, the Danish dental schools' clinical
   guideline on fluoride (October 2025) and the municipal dental service
 - **The United Kingdom** – NHS
+- **Sweden** – 1177 (brushing children's teeth, keeping your teeth clean, dental care costs)
+- **Norway** – helsenorge.no, the Norwegian Directorate of Health's guideline for children's dental
+  care, NHI.no and Oslo kommune
 
 Anywhere else – or OpenVoiceOS' default location, Lawrence in Kansas, which
 nobody chose – the teacher says only what all the sources agree on, and that

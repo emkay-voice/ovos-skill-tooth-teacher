@@ -29,7 +29,7 @@ At the end:
 
 > Done! Clean teeth. Spit the toothpaste out – but don't rinse with water.
 
-The advice to spit but not rinse is shown with its source: [sundhed.dk – Caries hos børn (Lægehåndbogen)](https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/paediatri/tilstande-og-sygdomme/oevrige-sygdomme/caries-hos-boern/), checked 2026-12-10 (Denmark); [NHS – How to keep your teeth clean](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/), checked 2026-12-10 (the UK).
+The advice to spit but not rinse is shown with its source: [sundhed.dk – Caries hos børn (Lægehåndbogen)](https://www.sundhed.dk/sundhedsfaglig/laegehaandbogen/paediatri/tilstande-og-sygdomme/oevrige-sygdomme/caries-hos-boern/), checked 2026-12-10 (Denmark); [NHS – How to keep your teeth clean](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/), checked 2026-12-10 (the United Kingdom); [1177 – Borsta tänder på barn](https://www.1177.se/barn--gravid/att-ta-hand-om-barn/praktiska-rad-i-vardagen/borsta-tander-pa-barn/), checked 2026-12-10 (Sweden); [NHI.no – Tannhelse hos barn](https://nhi.no/sykdommer/barn/ore-nese-hals/tannhelse-hos-barn), checked 2026-12-10 (Norway).
 
 > You have brushed 5 times in the last seven days.
 
