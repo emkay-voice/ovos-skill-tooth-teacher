@@ -1,0 +1,34 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.day_plan.helper.register:
+    when: day Plan starts the buddy for a step with a toothbrush picture ("brush teeth" in any language), and goes
+      on when it has ended
+    data: '{ended, id, picture, start, stop}'
+  ovos.jamband.background.start:
+    when: ask the jam band to play along
+  ovos.jamband.background.stop:
+    when: stops the jam band's background music
+    data: '{finish, source}'
+  ovos.tooth_teacher.brush.ended:
+    when: brushing ended – completed or stopped
+    data: '{completed, source}'
+  ovos.tooth_teacher.brush.started:
+    when: two minutes of brushing started
+    data: '{source}'
+  ovos.tooth_teacher.brush.status.response:
+    when: answers ovos.tooth_teacher.brush.status
+    data: '{brushing}'
+listens:
+  ovos.day_plan.helpers.ping:
+    does: day Plan starts the buddy for a step with a toothbrush picture ("brush teeth" in any language), and goes
+      on when it has ended
+  ovos.jamband.background.start.response:
+    does: 'the jam band''s answer: whether background music started'
+  ovos.tooth_teacher.brush.start:
+    does: starts the brushing buddy – from another skill (Day Plan's "brush teeth" step)
+  ovos.tooth_teacher.brush.status:
+    does: answers whether brushing is going on
+  ovos.tooth_teacher.brush.stop:
+    does: stops the brushing buddy
