@@ -3,8 +3,7 @@
 
 emits:
   ovos.day_plan.helper.register:
-    when: day Plan starts the buddy for a step with a toothbrush picture ("brush teeth" in any language), and goes
-      on when it has ended
+    when: tells Day Plan the brushing buddy helps with "brush teeth" steps
     data: '{ended, id, picture, start, stop}'
   ovos.jamband.background.start:
     when: ask the jam band to play along
@@ -22,8 +21,7 @@ emits:
     data: '{brushing}'
 listens:
   ovos.day_plan.helpers.ping:
-    does: day Plan starts the buddy for a step with a toothbrush picture ("brush teeth" in any language), and goes
-      on when it has ended
+    does: registers with Day Plan again when it starts
   ovos.jamband.background.start.response:
     does: 'the jam band''s answer: whether background music started'
   ovos.tooth_teacher.brush.start:
