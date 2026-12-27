@@ -152,6 +152,32 @@ profiles and what they have talked about, "Music while brushing", and
 teacher-core's shared settings – write on the screen, answer questions,
 thinking time.
 
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-tooth-teacher.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `music` | `"auto"` | Music from the [jam band](https://github.com/emkay-voice/ovos-skill-jamband) while brushing, if it is installed: `"auto"` or `"off"` |
+| `practice_count` | `6` | Questions or problems per lesson, 3–20 |
+| `explain` | `"normal"` | `"normal"`: a level the learner already knows starts with one done together. `"short"`: straight to practice |
+| `answer_seconds` | `60` | How long the teacher waits for an answer before asking again, 20–300 seconds |
+| `answer_questions` | `true` | Answer questions about the subject when they're asked of the assistant, before Wikipedia and others, and offer to show more |
+| `show_board` | `true` | Write on the screen while the teacher talks |
+| `demo_pause` | `2` | "Show me all the examples": the pause between them, in seconds |
+| `learners_file` | not set | Another file for the learners and their progress than the one all the teachers share |
+
+For example, no music while brushing:
+
+```json
+{
+  "music": "off"
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep
+the rest. Changes work from the next lesson; restart OpenVoiceOS after changing `learners_file`.
+
 ## For parents
 
 [A guide for parents](https://github.com/emkay-voice/ovos-skill-tooth-teacher/blob/main/docs/guide/README.md)
