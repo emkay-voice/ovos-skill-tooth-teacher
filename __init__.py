@@ -204,7 +204,7 @@ class ToothTeacherSkill(TeacherSkill):
         left = [t for t in mine if t not in done]
         return (left or mine)[0], None, "lesson"
 
-    def start_talk(self, eid: Optional[str] = None):
+    def talk_about(self, eid: Optional[str] = None):
         learner = self._learner()
         if not learner:
             return
@@ -221,7 +221,7 @@ class ToothTeacherSkill(TeacherSkill):
         if topic and not eid:
             self._say("topic_unknown", {"topics": self._topics()})
             return
-        self.start_talk(eid)
+        self.talk_about(eid)
 
     def handle_lesson(self, message):
         self._talk(message)
@@ -345,7 +345,7 @@ class ToothTeacherSkill(TeacherSkill):
     def then_talk(self, data: dict):
         eid = (data.get("offer_data") or {}).get("eid")
         if eid in self.engines:
-            self.start_talk(eid)
+            self.talk_about(eid)
 
     def handle_toothache(self, message):
         """Toothache, a broken or knocked-out tooth: never a diagnosis – a
